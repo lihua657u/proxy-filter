@@ -3,140 +3,40 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 001 | ⬇️ 9.12MB/s
-  password: shadowsocks
-  port: 443
-  server: 156.146.38.170
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 002 | ⬇️ 8.92MB/s
-  password: shadowsocks
-  port: 443
-  server: 156.146.38.169
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 003 | ⬇️ 8.87MB/s
-  password: shadowsocks
-  port: 443
-  server: 156.146.38.168
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 004 | ⬇️ 5.06MB/s
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.160
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 005 | ⬇️ 5.03MB/s
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.243
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 006 | ⬇️ 4.81MB/s
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.244
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 007 | ⬇️ 4.75MB/s
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.236
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 US 008 | ⬇️ 4.48MB/s
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 US 009 | ⬇️ 3.72MB/s
-  password: DGjtV63aPW3E
-  port: 443
-  server: 67.220.73.247
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 US 010 | ⬇️ 3.60MB/s
-  password: TyWIy6paiFUX
-  port: 443
-  server: 38.99.82.34
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦 CA 001 | ⬇️ 3.33MB/s
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇨🇦 CA 002 | ⬇️ 3.17MB/s
-  password: shadowsocks
-  port: 443
-  server: 149.22.95.183
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 🇺🇸 US 011 | ⬇️ 3.11MB/s
-  password: 'null'
+- name: 🇺🇸 US 001 | ⬇️ 7.84MB/s
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.209
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
-- name: 🇺🇸 US 012 | ⬇️ 3.01MB/s
-  password: 'null'
+- name: 🇺🇸 US 002 | ⬇️ 7.78MB/s
   port: 9002
   server: 138.199.35.210
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
-- name: 🇺🇸 US 013 | ⬇️ 3.01MB/s
+- name: 🇺🇸 US 003 | ⬇️ 7.71MB/s
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 004 | ⬇️ 7.63MB/s
   password: None
   port: 9002
-  server: 138.199.35.219
+  server: 138.199.35.202
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
+- name: 🇺🇸 US 005 | ⬇️ 7.59MB/s
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
 - cipher: aes-128-gcm
-  name: 🇺🇸 US 014 | ⬇️ 2.98MB/s
+  name: 🇺🇸 US 006 | ⬇️ 6.69MB/s
   password: shadowsocks
   port: 443
   server: 173.244.56.6
@@ -144,7 +44,16 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 🇺🇸 US 015 | ⬇️ 2.56MB/s
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US 007 | ⬇️ 5.80MB/s
+  password: 6yzcGxLalx0T
+  port: 443
+  server: 108.181.88.2
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 🇺🇸 US 008 | ⬇️ 5.62MB/s
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   port: 443
   server: 12.217.32.106
@@ -154,127 +63,230 @@ proxies:
   tls: true
   type: trojan
   udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸 US 016 | ⬇️ 2.18MB/s
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.9
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 🇺🇸 US 017 | ⬇️ 1.84MB/s
-  port: 44499
-  server: 45.61.188.134
-  type: socks5
-- cipher: aes-256-gcm
-  name: 🇺🇸 US 018 | ⬇️ 1.78MB/s
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-  port: 443
-  server: 45.207.207.25
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US 019 | ⬇️ 1.62MB/s
-  network: ws
-  port: 443
-  server: avgobeat.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    path: /linkvws
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL 001 | ⬇️ 1.60MB/s
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 193.29.139.235
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL 002 | ⬇️ 1.59MB/s
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.165
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL 003 | ⬇️ 1.57MB/s
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 DE 001 | ⬇️ 1.49MB/s
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: leviko-de9126.shopingggg.ir
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 DE 002 | ⬇️ 1.49MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.220.81.25
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 DE 003 | ⬇️ 1.47MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.173.25
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇷 FR 001 | ⬇️ 1.41MB/s
-  password: ySGkGhr2sKHV
-  port: 443
-  server: 23.162.152.245
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: qq
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇳🇱 NL 004 | ⬇️ 1.36MB/s
+  name: 🇺🇸 US 009 | ⬇️ 5.45MB/s
   port: 443
   reality-opts:
-    public-key: Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM
-    short-id: db0ba51484982eb2
-  server: 31.77.9.66
-  servername: lesson36.schoolpizorbz.xyz
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  server: 18.144.176.31
+  servername: www.amd.com
   skip-cert-verify: false
-  sni: lesson36.schoolpizorbz.xyz
+  sni: www.amd.com
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+- cipher: aes-128-gcm
+  name: 🇺🇸 US 010 | ⬇️ 4.65MB/s
+  password: shadowsocks
+  port: 443
+  server: 156.146.38.170
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇺🇸 US 011 | ⬇️ 4.41MB/s
+  password: shadowsocks
+  port: 443
+  server: 156.146.38.168
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇨🇦 CA 001 | ⬇️ 3.64MB/s
+  password: shadowsocks
+  port: 443
+  server: 149.22.95.183
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 🇺🇸 US 012 | ⬇️ 2.85MB/s
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US 013 | ⬇️ 2.74MB/s
+  password: TyWIy6paiFUX
+  port: 443
+  server: 38.99.82.34
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US 014 | ⬇️ 2.71MB/s
+  password: H12pAAJYL
+  port: 443
+  server: 108.181.133.138
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇺🇸 US 015 | ⬇️ 2.67MB/s
+  password: shadowsocks
+  port: 443
+  server: 37.19.198.243
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US 016 | ⬇️ 2.56MB/s
+  password: DGjtV63aPW3E
+  port: 443
+  server: 67.220.73.247
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇺🇸 US 017 | ⬇️ 2.51MB/s
+  password: shadowsocks
+  port: 443
+  server: 37.19.198.236
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇺🇸 US 018 | ⬇️ 2.49MB/s
+  password: shadowsocks
+  port: 443
+  server: 37.19.198.244
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇺🇸 US 019 | ⬇️ 2.32MB/s
+  password: shadowsocks
+  port: 443
+  server: 37.19.198.160
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸 US 020 | ⬇️ 2.04MB/s
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇯🇵 JP 001 | ⬇️ 1.59MB/s
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.240
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇯🇵 JP 002 | ⬇️ 1.58MB/s
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.204
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇯🇵 JP 003 | ⬇️ 1.58MB/s
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.241
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇩🇪 DE 004 | ⬇️ 1.34MB/s
+  name: 🇺🇸 US 021 | ⬇️ 1.56MB/s
+  port: 443
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+  server: 5.34.178.120
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧 GB 001 | ⬇️ 1.53MB/s
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇦 CA 002 | ⬇️ 1.51MB/s
+  password: PmCqK98WqhSC
+  port: 443
+  server: 134.195.198.163
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸 US 022 | ⬇️ 1.49MB/s
+  port: 443
+  reality-opts:
+    public-key: ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk
+    short-id: 0990d22f
+  server: 167.17.69.171
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00144519-7e0d-476b-8d28-435576af9262
+- name: 🇨🇦 CA 003 | ⬇️ 1.40MB/s
+  port: 443
+  server: 206.223.183.13
+  skip-cert-verify: true
+  tls: true
+  type: http
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇭 CH 001 | ⬇️ 1.22MB/s
+  password: ncIkubmoDGslAA
+  port: 443
+  server: leviko-ch0671.shopingggg.ir
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 🇺🇸 US 023 | ⬇️ 1.20MB/s
+  password: x
+  port: 7141
+  server: by-us-fmt-5-edge-1.bringyour.com
+  type: socks5
+  username: 06H2RK9LSBV6PMHB1L9KDKE4EDU770FTR63V50NR9J1J9AF9TN17NHCP24
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 DE 001 | ⬇️ 1.13MB/s
   port: 443
   reality-opts:
     public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
     short-id: b07db271aacb7c23
-  server: leviko-de6079.shopingggg.ir
+  server: 191.44.118.152
   servername: node-de.webstealing.cc
   skip-cert-verify: false
   sni: node-de.webstealing.cc
@@ -282,32 +294,41 @@ proxies:
   type: vless
   udp: true
   uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+- cipher: chacha20-ietf-poly1305
+  name: 🇪🇸 ES 001 | ⬇️ 1.12MB/s
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇳🇱 NL 005 | ⬇️ 1.30MB/s
+  flow: xtls-rprx-vision-udp443
+  name: 🇺🇸 US 024 | ⬇️ 1.09MB/s
   port: 443
   reality-opts:
-    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
-    short-id: afd0d3b703f1ed70
-  server: 31.77.13.2
-  servername: lesson67.schoolpizorbz.xyz
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.231
+  servername: yahoo.com
   skip-cert-verify: false
-  sni: lesson67.schoolpizorbz.xyz
+  sni: yahoo.com
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🇳🇱 NL 006 | ⬇️ 1.26MB/s
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- name: 🇳🇱 NL 001 | ⬇️ 1.06MB/s
   password: 'null'
-  port: 443
-  server: 185.140.209.235
+  port: 23856
+  server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- client-fingerprint: edge
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇮🇹 IT 001 | ⬇️ 1.24MB/s
+  name: 🇮🇹 IT 001 | ⬇️ 1.05MB/s
   port: 8443
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
@@ -320,98 +341,118 @@ proxies:
   type: vless
   udp: true
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇵🇱 PL 001 | ⬇️ 1.22MB/s
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 DE 002 | ⬇️ 1.04MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  server: lesson1.schoolpizorbz.xyz
-  servername: lesson1.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson1.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇺🇸 US 020 | ⬇️ 1.22MB/s
-  port: 443
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  server: lesson14.schoolpizorbz.xyz
-  servername: lesson14.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson14.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🇳🇱 NL 007 | ⬇️ 1.21MB/s
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇳🇱 NL 008 | ⬇️ 1.21MB/s
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: chacha20-ietf-poly1305
-  name: 🇪🇸 ES 001 | ⬇️ 1.21MB/s
-  password: qItG8SueYQcP
-  port: 443
-  server: 108.181.121.170
+  server: 47.245.174.67
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
-- name: 🇳🇱 NL 009 | ⬇️ 1.19MB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇵🇱 PL 002 | ⬇️ 1.19MB/s
+  name: 🇳🇱 NL 002 | ⬇️ 1.03MB/s
   port: 443
   reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-  server: 201.58.178.197
-  servername: lesson4.schoolpizorbz.xyz
+    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
+    short-id: afd0d3b703f1ed70
+  server: 31.77.13.2
+  servername: lesson67.schoolpizorbz.xyz
   skip-cert-verify: false
-  sni: lesson4.schoolpizorbz.xyz
+  sni: lesson67.schoolpizorbz.xyz
   tls: true
   type: vless
   udp: true
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 US 021 | ⬇️ 1.19MB/s
-  password: eDfN7SODQceIOmIAbtJJtK
+- flow: xtls-rprx-vision
+  name: 🇵🇱 PL 001 | ⬇️ 1.03MB/s
   port: 443
-  server: 198.98.53.130
+  server: leviko-pl3691.shopingggg.ir
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  sni: 31tawwo0.virtual-network.lol
+  tls: true
+  type: vless
+  udp: true
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+- name: 🇯🇵 JP 004 | ⬇️ 1.03MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 DE 003 | ⬇️ 1.03MB/s
+  port: 443
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  server: 82.118.19.153
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸 US 025 | ⬇️ 1.02MB/s
+  port: 443
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+  server: 47.253.226.114
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+- cipher: aes-128-gcm
+  name: 🇬🇧 GB 002 | ⬇️ 1.01MB/s
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
-- name: 🇳🇱 NL 010 | ⬇️ 1.18MB/s
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱 PL 002 | ⬇️ 1.01MB/s
+  port: 443
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 191.217.253.12
+  servername: 191.217.253.12
+  skip-cert-verify: false
+  sni: 191.217.253.12
   tls: true
-  type: http
+  type: vless
+  udp: true
+  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱 NL 003 | ⬇️ 1.01MB/s
+  port: 443
+  reality-opts:
+    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
+    short-id: dd3519f8d7626e05
+  server: 87.199.205.28
+  servername: vkvd754.okcdn.ru
+  skip-cert-verify: false
+  sni: vkvd754.okcdn.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇺🇸 US 022 | ⬇️ 1.18MB/s
+  name: 🇵🇱 PL 003 | ⬇️ 1.01MB/s
   port: 443
   reality-opts:
     public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
@@ -424,100 +465,9 @@ proxies:
   type: vless
   udp: true
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇵🇱 PL 003 | ⬇️ 1.18MB/s
-  port: 443
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  server: 201.58.178.207
-  servername: lesson2.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson2.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇫🇮 FI 001 | ⬇️ 1.17MB/s
-  port: 443
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  server: 201.58.176.19
-  servername: lesson9.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson9.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇵🇱 PL 004 | ⬇️ 1.17MB/s
-  port: 443
-  reality-opts:
-    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
-    short-id: 2e3656d5425ca623
-  server: 201.58.190.223
-  servername: lesson7.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson7.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🇳🇱 NL 011 | ⬇️ 1.16MB/s
-  port: 9443
-  server: 161.129.60.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇵🇱 PL 005 | ⬇️ 1.16MB/s
-  port: 443
-  reality-opts:
-    public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
-    short-id: fda0df7561508080
-  server: lesson3.schoolpizorbz.xyz
-  servername: lesson3.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson3.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🇩🇪 DE 005 | ⬇️ 1.15MB/s
-  port: 443
-  server: 89.167.80.209
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: false
-  sni: edge-test-01.arrowinout.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇮 FI 002 | ⬇️ 1.15MB/s
-  port: 443
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  server: 83.143.112.79
-  servername: lesson10.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson10.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸 US 023 | ⬇️ 1.12MB/s
+  name: 🇩🇪 DE 004 | ⬇️ 1.01MB/s
   port: 443
   reality-opts:
     public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
@@ -530,256 +480,144 @@ proxies:
   type: vless
   udp: true
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇩🇪 DE 005 | ⬇️ 1.01MB/s
+  port: 443
+  reality-opts:
+    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
+    short-id: 9735c9b8cc6b0277
+  server: 153.56.229.123
+  servername: 0d0f87t.pl9.h1clayd.click
+  skip-cert-verify: false
+  sni: 0d0f87t.pl9.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇺🇸 US 024 | ⬇️ 1.12MB/s
+  name: 🇵🇱 PL 004 | ⬇️ 1.00MB/s
   port: 443
   reality-opts:
-    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
-    short-id: 4e1a1a1c3d18869e
-  server: 48.102.174.147
-  servername: lesson15.schoolpizorbz.xyz
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  server: 201.58.178.197
+  servername: lesson4.schoolpizorbz.xyz
   skip-cert-verify: false
-  sni: lesson15.schoolpizorbz.xyz
+  sni: lesson4.schoolpizorbz.xyz
   tls: true
   type: vless
   udp: true
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 014330a0bc49
-  name: 🇫🇷 FR 002 | ⬇️ 1.11MB/s
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM
-    short-id: bcdf2f17d7371e1c
-  server: 3eee18g.es7.h1clayd.click
-  servername: 3eee18g.es7.h1clayd.click
-  skip-cert-verify: false
-  sni: 3eee18g.es7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸 US 025 | ⬇️ 1.09MB/s
-  port: 443
-  reality-opts:
-    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
-    short-id: 4e1a1a1c3d18869e
-  server: lesson15.schoolpizorbz.xyz
-  servername: lesson15.schoolpizorbz.xyz
-  skip-cert-verify: false
-  sni: lesson15.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🇳🇱 NL 012 | ⬇️ 1.08MB/s
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: testuser1
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇸🇪 SE 001 | ⬇️ 1.06MB/s
-  port: 443
-  reality-opts:
-    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-    short-id: 6ba85179e30d4fc2
-  server: latvia-1.shared-download.vip
-  servername: latvia-1.shared-download.vip
-  skip-cert-verify: false
-  sni: latvia-1.shared-download.vip
-  tls: true
-  type: vless
-  udp: true
-  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
-- client-fingerprint: firefox
-  name: 🇫🇷 FR 003 | ⬇️ 1.04MB/s
-  port: 443
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  server: c12d96t.es7.h1clayd.click
-  servername: c12d96t.es7.h1clayd.click
-  skip-cert-verify: false
-  sni: c12d96t.es7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: 🇪🇸 ES 002 | ⬇️ 1.01MB/s
-  port: 443
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  server: 7aa271t.es9.h1clayd.click
-  servername: 7aa271t.es9.h1clayd.click
-  skip-cert-verify: false
-  sni: 7aa271t.es9.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇺🇸 US 026 | ⬇️ 1.00MB/s
-  port: 443
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-  server: e293c7t.us3.h1clayd.click
-  servername: e293c7t.us3.h1clayd.click
-  skip-cert-verify: false
-  sni: e293c7t.us3.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🇫🇷 FR 004 | ⬇️ 1.00MB/s
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  tls: true
-  type: http
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 9.12MB/s
-  - 🇺🇸 US 002 | ⬇️ 8.92MB/s
-  - 🇺🇸 US 003 | ⬇️ 8.87MB/s
-  - 🇺🇸 US 004 | ⬇️ 5.06MB/s
-  - 🇺🇸 US 005 | ⬇️ 5.03MB/s
-  - 🇺🇸 US 006 | ⬇️ 4.81MB/s
-  - 🇺🇸 US 007 | ⬇️ 4.75MB/s
-  - 🇺🇸 US 008 | ⬇️ 4.48MB/s
-  - 🇺🇸 US 009 | ⬇️ 3.72MB/s
-  - 🇺🇸 US 010 | ⬇️ 3.60MB/s
-  - 🇨🇦 CA 001 | ⬇️ 3.33MB/s
-  - 🇨🇦 CA 002 | ⬇️ 3.17MB/s
-  - 🇺🇸 US 011 | ⬇️ 3.11MB/s
-  - 🇺🇸 US 012 | ⬇️ 3.01MB/s
-  - 🇺🇸 US 013 | ⬇️ 3.01MB/s
-  - 🇺🇸 US 014 | ⬇️ 2.98MB/s
-  - 🇺🇸 US 015 | ⬇️ 2.56MB/s
-  - 🇺🇸 US 016 | ⬇️ 2.18MB/s
-  - 🇺🇸 US 017 | ⬇️ 1.84MB/s
-  - 🇺🇸 US 018 | ⬇️ 1.78MB/s
-  - 🇺🇸 US 019 | ⬇️ 1.62MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.60MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.59MB/s
-  - 🇳🇱 NL 003 | ⬇️ 1.57MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.49MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.49MB/s
-  - 🇩🇪 DE 003 | ⬇️ 1.47MB/s
-  - 🇫🇷 FR 001 | ⬇️ 1.41MB/s
-  - 🇳🇱 NL 004 | ⬇️ 1.36MB/s
-  - 🇩🇪 DE 004 | ⬇️ 1.34MB/s
-  - 🇳🇱 NL 005 | ⬇️ 1.30MB/s
-  - 🇳🇱 NL 006 | ⬇️ 1.26MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.24MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.22MB/s
-  - 🇺🇸 US 020 | ⬇️ 1.22MB/s
-  - 🇳🇱 NL 007 | ⬇️ 1.21MB/s
-  - 🇳🇱 NL 008 | ⬇️ 1.21MB/s
-  - 🇪🇸 ES 001 | ⬇️ 1.21MB/s
-  - 🇳🇱 NL 009 | ⬇️ 1.19MB/s
-  - 🇵🇱 PL 002 | ⬇️ 1.19MB/s
-  - 🇺🇸 US 021 | ⬇️ 1.19MB/s
-  - 🇳🇱 NL 010 | ⬇️ 1.18MB/s
-  - 🇺🇸 US 022 | ⬇️ 1.18MB/s
-  - 🇵🇱 PL 003 | ⬇️ 1.18MB/s
-  - 🇫🇮 FI 001 | ⬇️ 1.17MB/s
-  - 🇵🇱 PL 004 | ⬇️ 1.17MB/s
-  - 🇳🇱 NL 011 | ⬇️ 1.16MB/s
-  - 🇵🇱 PL 005 | ⬇️ 1.16MB/s
-  - 🇩🇪 DE 005 | ⬇️ 1.15MB/s
-  - 🇫🇮 FI 002 | ⬇️ 1.15MB/s
-  - 🇺🇸 US 023 | ⬇️ 1.12MB/s
-  - 🇺🇸 US 024 | ⬇️ 1.12MB/s
-  - 🇫🇷 FR 002 | ⬇️ 1.11MB/s
-  - 🇺🇸 US 025 | ⬇️ 1.09MB/s
-  - 🇳🇱 NL 012 | ⬇️ 1.08MB/s
-  - 🇸🇪 SE 001 | ⬇️ 1.06MB/s
-  - 🇫🇷 FR 003 | ⬇️ 1.04MB/s
-  - 🇪🇸 ES 002 | ⬇️ 1.01MB/s
-  - 🇺🇸 US 026 | ⬇️ 1.00MB/s
-  - 🇫🇷 FR 004 | ⬇️ 1.00MB/s
+  - 🇺🇸 US 001 | ⬇️ 7.84MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.78MB/s
+  - 🇺🇸 US 003 | ⬇️ 7.71MB/s
+  - 🇺🇸 US 004 | ⬇️ 7.63MB/s
+  - 🇺🇸 US 005 | ⬇️ 7.59MB/s
+  - 🇺🇸 US 006 | ⬇️ 6.69MB/s
+  - 🇺🇸 US 007 | ⬇️ 5.80MB/s
+  - 🇺🇸 US 008 | ⬇️ 5.62MB/s
+  - 🇺🇸 US 009 | ⬇️ 5.45MB/s
+  - 🇺🇸 US 010 | ⬇️ 4.65MB/s
+  - 🇺🇸 US 011 | ⬇️ 4.41MB/s
+  - 🇨🇦 CA 001 | ⬇️ 3.64MB/s
+  - 🇺🇸 US 012 | ⬇️ 2.85MB/s
+  - 🇺🇸 US 013 | ⬇️ 2.74MB/s
+  - 🇺🇸 US 014 | ⬇️ 2.71MB/s
+  - 🇺🇸 US 015 | ⬇️ 2.67MB/s
+  - 🇺🇸 US 016 | ⬇️ 2.56MB/s
+  - 🇺🇸 US 017 | ⬇️ 2.51MB/s
+  - 🇺🇸 US 018 | ⬇️ 2.49MB/s
+  - 🇺🇸 US 019 | ⬇️ 2.32MB/s
+  - 🇺🇸 US 020 | ⬇️ 2.04MB/s
+  - 🇯🇵 JP 001 | ⬇️ 1.59MB/s
+  - 🇯🇵 JP 002 | ⬇️ 1.58MB/s
+  - 🇯🇵 JP 003 | ⬇️ 1.58MB/s
+  - 🇺🇸 US 021 | ⬇️ 1.56MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.53MB/s
+  - 🇨🇦 CA 002 | ⬇️ 1.51MB/s
+  - 🇺🇸 US 022 | ⬇️ 1.49MB/s
+  - 🇨🇦 CA 003 | ⬇️ 1.40MB/s
+  - 🇨🇭 CH 001 | ⬇️ 1.22MB/s
+  - 🇺🇸 US 023 | ⬇️ 1.20MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.13MB/s
+  - 🇪🇸 ES 001 | ⬇️ 1.12MB/s
+  - 🇺🇸 US 024 | ⬇️ 1.09MB/s
+  - 🇳🇱 NL 001 | ⬇️ 1.06MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.05MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.04MB/s
+  - 🇳🇱 NL 002 | ⬇️ 1.03MB/s
+  - 🇵🇱 PL 001 | ⬇️ 1.03MB/s
+  - 🇯🇵 JP 004 | ⬇️ 1.03MB/s
+  - 🇩🇪 DE 003 | ⬇️ 1.03MB/s
+  - 🇺🇸 US 025 | ⬇️ 1.02MB/s
+  - 🇬🇧 GB 002 | ⬇️ 1.01MB/s
+  - 🇵🇱 PL 002 | ⬇️ 1.01MB/s
+  - 🇳🇱 NL 003 | ⬇️ 1.01MB/s
+  - 🇵🇱 PL 003 | ⬇️ 1.01MB/s
+  - 🇩🇪 DE 004 | ⬇️ 1.01MB/s
+  - 🇩🇪 DE 005 | ⬇️ 1.01MB/s
+  - 🇵🇱 PL 004 | ⬇️ 1.00MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 9.12MB/s
-  - 🇺🇸 US 002 | ⬇️ 8.92MB/s
-  - 🇺🇸 US 003 | ⬇️ 8.87MB/s
-  - 🇺🇸 US 004 | ⬇️ 5.06MB/s
-  - 🇺🇸 US 005 | ⬇️ 5.03MB/s
-  - 🇺🇸 US 006 | ⬇️ 4.81MB/s
-  - 🇺🇸 US 007 | ⬇️ 4.75MB/s
-  - 🇺🇸 US 008 | ⬇️ 4.48MB/s
-  - 🇺🇸 US 009 | ⬇️ 3.72MB/s
-  - 🇺🇸 US 010 | ⬇️ 3.60MB/s
-  - 🇨🇦 CA 001 | ⬇️ 3.33MB/s
-  - 🇨🇦 CA 002 | ⬇️ 3.17MB/s
-  - 🇺🇸 US 011 | ⬇️ 3.11MB/s
-  - 🇺🇸 US 012 | ⬇️ 3.01MB/s
-  - 🇺🇸 US 013 | ⬇️ 3.01MB/s
-  - 🇺🇸 US 014 | ⬇️ 2.98MB/s
-  - 🇺🇸 US 015 | ⬇️ 2.56MB/s
-  - 🇺🇸 US 016 | ⬇️ 2.18MB/s
-  - 🇺🇸 US 017 | ⬇️ 1.84MB/s
-  - 🇺🇸 US 018 | ⬇️ 1.78MB/s
-  - 🇺🇸 US 019 | ⬇️ 1.62MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.60MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.59MB/s
-  - 🇳🇱 NL 003 | ⬇️ 1.57MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.49MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.49MB/s
-  - 🇩🇪 DE 003 | ⬇️ 1.47MB/s
-  - 🇫🇷 FR 001 | ⬇️ 1.41MB/s
-  - 🇳🇱 NL 004 | ⬇️ 1.36MB/s
-  - 🇩🇪 DE 004 | ⬇️ 1.34MB/s
-  - 🇳🇱 NL 005 | ⬇️ 1.30MB/s
-  - 🇳🇱 NL 006 | ⬇️ 1.26MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.24MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.22MB/s
-  - 🇺🇸 US 020 | ⬇️ 1.22MB/s
-  - 🇳🇱 NL 007 | ⬇️ 1.21MB/s
-  - 🇳🇱 NL 008 | ⬇️ 1.21MB/s
-  - 🇪🇸 ES 001 | ⬇️ 1.21MB/s
-  - 🇳🇱 NL 009 | ⬇️ 1.19MB/s
-  - 🇵🇱 PL 002 | ⬇️ 1.19MB/s
-  - 🇺🇸 US 021 | ⬇️ 1.19MB/s
-  - 🇳🇱 NL 010 | ⬇️ 1.18MB/s
-  - 🇺🇸 US 022 | ⬇️ 1.18MB/s
-  - 🇵🇱 PL 003 | ⬇️ 1.18MB/s
-  - 🇫🇮 FI 001 | ⬇️ 1.17MB/s
-  - 🇵🇱 PL 004 | ⬇️ 1.17MB/s
-  - 🇳🇱 NL 011 | ⬇️ 1.16MB/s
-  - 🇵🇱 PL 005 | ⬇️ 1.16MB/s
-  - 🇩🇪 DE 005 | ⬇️ 1.15MB/s
-  - 🇫🇮 FI 002 | ⬇️ 1.15MB/s
-  - 🇺🇸 US 023 | ⬇️ 1.12MB/s
-  - 🇺🇸 US 024 | ⬇️ 1.12MB/s
-  - 🇫🇷 FR 002 | ⬇️ 1.11MB/s
-  - 🇺🇸 US 025 | ⬇️ 1.09MB/s
-  - 🇳🇱 NL 012 | ⬇️ 1.08MB/s
-  - 🇸🇪 SE 001 | ⬇️ 1.06MB/s
-  - 🇫🇷 FR 003 | ⬇️ 1.04MB/s
-  - 🇪🇸 ES 002 | ⬇️ 1.01MB/s
-  - 🇺🇸 US 026 | ⬇️ 1.00MB/s
-  - 🇫🇷 FR 004 | ⬇️ 1.00MB/s
+  - 🇺🇸 US 001 | ⬇️ 7.84MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.78MB/s
+  - 🇺🇸 US 003 | ⬇️ 7.71MB/s
+  - 🇺🇸 US 004 | ⬇️ 7.63MB/s
+  - 🇺🇸 US 005 | ⬇️ 7.59MB/s
+  - 🇺🇸 US 006 | ⬇️ 6.69MB/s
+  - 🇺🇸 US 007 | ⬇️ 5.80MB/s
+  - 🇺🇸 US 008 | ⬇️ 5.62MB/s
+  - 🇺🇸 US 009 | ⬇️ 5.45MB/s
+  - 🇺🇸 US 010 | ⬇️ 4.65MB/s
+  - 🇺🇸 US 011 | ⬇️ 4.41MB/s
+  - 🇨🇦 CA 001 | ⬇️ 3.64MB/s
+  - 🇺🇸 US 012 | ⬇️ 2.85MB/s
+  - 🇺🇸 US 013 | ⬇️ 2.74MB/s
+  - 🇺🇸 US 014 | ⬇️ 2.71MB/s
+  - 🇺🇸 US 015 | ⬇️ 2.67MB/s
+  - 🇺🇸 US 016 | ⬇️ 2.56MB/s
+  - 🇺🇸 US 017 | ⬇️ 2.51MB/s
+  - 🇺🇸 US 018 | ⬇️ 2.49MB/s
+  - 🇺🇸 US 019 | ⬇️ 2.32MB/s
+  - 🇺🇸 US 020 | ⬇️ 2.04MB/s
+  - 🇯🇵 JP 001 | ⬇️ 1.59MB/s
+  - 🇯🇵 JP 002 | ⬇️ 1.58MB/s
+  - 🇯🇵 JP 003 | ⬇️ 1.58MB/s
+  - 🇺🇸 US 021 | ⬇️ 1.56MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.53MB/s
+  - 🇨🇦 CA 002 | ⬇️ 1.51MB/s
+  - 🇺🇸 US 022 | ⬇️ 1.49MB/s
+  - 🇨🇦 CA 003 | ⬇️ 1.40MB/s
+  - 🇨🇭 CH 001 | ⬇️ 1.22MB/s
+  - 🇺🇸 US 023 | ⬇️ 1.20MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.13MB/s
+  - 🇪🇸 ES 001 | ⬇️ 1.12MB/s
+  - 🇺🇸 US 024 | ⬇️ 1.09MB/s
+  - 🇳🇱 NL 001 | ⬇️ 1.06MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.05MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.04MB/s
+  - 🇳🇱 NL 002 | ⬇️ 1.03MB/s
+  - 🇵🇱 PL 001 | ⬇️ 1.03MB/s
+  - 🇯🇵 JP 004 | ⬇️ 1.03MB/s
+  - 🇩🇪 DE 003 | ⬇️ 1.03MB/s
+  - 🇺🇸 US 025 | ⬇️ 1.02MB/s
+  - 🇬🇧 GB 002 | ⬇️ 1.01MB/s
+  - 🇵🇱 PL 002 | ⬇️ 1.01MB/s
+  - 🇳🇱 NL 003 | ⬇️ 1.01MB/s
+  - 🇵🇱 PL 003 | ⬇️ 1.01MB/s
+  - 🇩🇪 DE 004 | ⬇️ 1.01MB/s
+  - 🇩🇪 DE 005 | ⬇️ 1.01MB/s
+  - 🇵🇱 PL 004 | ⬇️ 1.00MB/s
 rules:
 - MATCH,PROXY
