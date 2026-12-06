@@ -3,7 +3,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 US 001 | ⬇️ 5.32MB/s
+- name: 🇺🇸 US 001 | ⬇️ 9.29MB/s
   password: self:x6uDCwbYrdqPUcmotDvuGXOi
   port: 8444
   server: vps.wannian.fun
@@ -12,31 +12,58 @@ proxies:
   sni: vps.wannian.fun
   type: hysteria2
   udp: true
-- name: 🇺🇸 US 002 | ⬇️ 1.99MB/s
-  password: f769ebd1-67f4-41d5-a1b7-b82f6618c1cf
-  port: 21539
-  server: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: 🇺🇸 US 003 | ⬇️ 1.86MB/s
-  password: f769ebd1-67f4-41d5-a1b7-b82f6618c1cf
-  port: 21540
-  server: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 DE 001 | ⬇️ 1.55MB/s
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  port: 443
-  server: 107.151.141.238
+- client-fingerprint: chrome
+  name: 🇨🇦 CA 001 | ⬇️ 6.35MB/s
+  network: ws
+  port: 2053
+  server: saas.sin.fan
+  servername: vp4.1145678.xyz
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: vp4.1145678.xyz
+  tls: true
+  type: vless
   udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp4.1145678.xyz
+    path: /wenku/comics
+- client-fingerprint: firefox
+  name: 🇨🇦 CA 002 | ⬇️ 2.28MB/s
+  network: ws
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  servername: likejennie.pages.dev
+  skip-cert-verify: false
+  sni: likejennie.pages.dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /
+- name: 🇺🇸 US 002 | ⬇️ 1.94MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL 001 | ⬇️ 1.64MB/s
+  password: 6daLqV3AjUb3
+  port: 443
+  server: 108.181.124.226
+  type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹 IT 001 | ⬇️ 1.36MB/s
+  name: 🇮🇹 IT 001 | ⬇️ 1.60MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 002 | ⬇️ 1.59MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -45,7 +72,34 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹 IT 002 | ⬇️ 1.35MB/s
+  name: 🇮🇹 IT 003 | ⬇️ 1.59MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 004 | ⬇️ 1.59MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 005 | ⬇️ 1.58MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 006 | ⬇️ 1.57MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
@@ -53,19 +107,44 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 🇩🇪 DE 002 | ⬇️ 1.35MB/s
-  obfs: salamander
-  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  port: 8443
-  server: 49.12.106.247
-  servername: 49.12.106.247
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 007 | ⬇️ 1.57MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
   skip-cert-verify: false
-  sni: 49.12.106.247
-  type: hysteria2
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 008 | ⬇️ 1.57MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 009 | ⬇️ 1.57MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 010 | ⬇️ 1.56MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
   udp: true
 - client-fingerprint: firefox
-  name: 🇳🇱 NL 001 | ⬇️ 1.31MB/s
+  name: 🇩🇪 DE 001 | ⬇️ 1.44MB/s
   port: 443
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
@@ -78,39 +157,99 @@ proxies:
   type: vless
   udp: true
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇬🇧 GB 001 | ⬇️ 1.27MB/s
+- client-fingerprint: edge
+  name: 🇩🇪 DE 002 | ⬇️ 1.39MB/s
   port: 443
   reality-opts:
-    public-key: RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk
-    short-id: 25349b36802f
-  server: 195.72.166.251
-  servername: www.lloydsbankinggroup.com
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  server: 71b840t.de7.h1clayd.click
+  servername: 71b840t.de7.h1clayd.click
   skip-cert-verify: false
-  sni: www.lloydsbankinggroup.com
+  sni: 71b840t.de7.h1clayd.click
   tls: true
   type: vless
   udp: true
-  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇳🇱 NL 002 | ⬇️ 1.20MB/s
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+- name: 🇳🇱 NL 002 | ⬇️ 1.36MB/s
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱 NL 003 | ⬇️ 1.35MB/s
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪 DE 003 | ⬇️ 1.34MB/s
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  port: 8443
+  server: 49.12.106.247
+  servername: 49.12.106.247
+  skip-cert-verify: false
+  sni: 49.12.106.247
+  type: hysteria2
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 🇫🇮 FI 001 | ⬇️ 1.30MB/s
+  network: grpc
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
+  port: 443
+  server: 31.77.138.33
+  servername: fl.global-cdn.org
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: 🇳🇱 NL 004 | ⬇️ 1.30MB/s
+  network: grpc
   port: 443
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.228.222.89
-  servername: key-master-saver.com
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  server: c2a3fcg.de27.hopnode.icu
+  servername: c2a3fcg.de27.hopnode.icu
   skip-cert-verify: false
-  sni: key-master-saver.com
+  sni: c2a3fcg.de27.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 🇩🇪 DE 004 | ⬇️ 1.23MB/s
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: firefox
+  name: 🏳️ NE 001 | ⬇️ 1.12MB/s
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  sni: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇵🇱 PL 001 | ⬇️ 1.19MB/s
+  name: 🇵🇱 PL 001 | ⬇️ 1.11MB/s
   port: 3443
   reality-opts:
     public-key: 8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI
@@ -123,66 +262,99 @@ proxies:
   type: vless
   udp: true
   uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 003 | ⬇️ 1.18MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇸🇪 SE 001 | ⬇️ 1.10MB/s
+  name: 🇪🇸 ES 001 | ⬇️ 1.03MB/s
   port: 443
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.185.83.38
-  servername: key-master-saver.com
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  server: 46.28.71.247
+  servername: www.cloudflare.com
   skip-cert-verify: false
-  sni: key-master-saver.com
+  sni: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+- client-fingerprint: firefox
+  name: 🇩🇪 DE 005 | ⬇️ 1.03MB/s
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  server: db66aft.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
+  skip-cert-verify: false
+  sni: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 5.32MB/s
-  - 🇺🇸 US 002 | ⬇️ 1.99MB/s
-  - 🇺🇸 US 003 | ⬇️ 1.86MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.55MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.36MB/s
-  - 🇮🇹 IT 002 | ⬇️ 1.35MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.35MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.31MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.27MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.20MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.19MB/s
-  - 🇮🇹 IT 003 | ⬇️ 1.18MB/s
-  - 🇸🇪 SE 001 | ⬇️ 1.10MB/s
+  - 🇺🇸 US 001 | ⬇️ 9.29MB/s
+  - 🇨🇦 CA 001 | ⬇️ 6.35MB/s
+  - 🇨🇦 CA 002 | ⬇️ 2.28MB/s
+  - 🇺🇸 US 002 | ⬇️ 1.94MB/s
+  - 🇳🇱 NL 001 | ⬇️ 1.64MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.60MB/s
+  - 🇮🇹 IT 002 | ⬇️ 1.59MB/s
+  - 🇮🇹 IT 003 | ⬇️ 1.59MB/s
+  - 🇮🇹 IT 004 | ⬇️ 1.59MB/s
+  - 🇮🇹 IT 005 | ⬇️ 1.58MB/s
+  - 🇮🇹 IT 006 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 007 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 008 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 009 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 010 | ⬇️ 1.56MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.44MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.39MB/s
+  - 🇳🇱 NL 002 | ⬇️ 1.36MB/s
+  - 🇳🇱 NL 003 | ⬇️ 1.35MB/s
+  - 🇩🇪 DE 003 | ⬇️ 1.34MB/s
+  - 🇫🇮 FI 001 | ⬇️ 1.30MB/s
+  - 🇳🇱 NL 004 | ⬇️ 1.30MB/s
+  - 🇩🇪 DE 004 | ⬇️ 1.23MB/s
+  - 🏳️ NE 001 | ⬇️ 1.12MB/s
+  - 🇵🇱 PL 001 | ⬇️ 1.11MB/s
+  - 🇪🇸 ES 001 | ⬇️ 1.03MB/s
+  - 🇩🇪 DE 005 | ⬇️ 1.03MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 5.32MB/s
-  - 🇺🇸 US 002 | ⬇️ 1.99MB/s
-  - 🇺🇸 US 003 | ⬇️ 1.86MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.55MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.36MB/s
-  - 🇮🇹 IT 002 | ⬇️ 1.35MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.35MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.31MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.27MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.20MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.19MB/s
-  - 🇮🇹 IT 003 | ⬇️ 1.18MB/s
-  - 🇸🇪 SE 001 | ⬇️ 1.10MB/s
+  - 🇺🇸 US 001 | ⬇️ 9.29MB/s
+  - 🇨🇦 CA 001 | ⬇️ 6.35MB/s
+  - 🇨🇦 CA 002 | ⬇️ 2.28MB/s
+  - 🇺🇸 US 002 | ⬇️ 1.94MB/s
+  - 🇳🇱 NL 001 | ⬇️ 1.64MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.60MB/s
+  - 🇮🇹 IT 002 | ⬇️ 1.59MB/s
+  - 🇮🇹 IT 003 | ⬇️ 1.59MB/s
+  - 🇮🇹 IT 004 | ⬇️ 1.59MB/s
+  - 🇮🇹 IT 005 | ⬇️ 1.58MB/s
+  - 🇮🇹 IT 006 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 007 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 008 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 009 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 010 | ⬇️ 1.56MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.44MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.39MB/s
+  - 🇳🇱 NL 002 | ⬇️ 1.36MB/s
+  - 🇳🇱 NL 003 | ⬇️ 1.35MB/s
+  - 🇩🇪 DE 003 | ⬇️ 1.34MB/s
+  - 🇫🇮 FI 001 | ⬇️ 1.30MB/s
+  - 🇳🇱 NL 004 | ⬇️ 1.30MB/s
+  - 🇩🇪 DE 004 | ⬇️ 1.23MB/s
+  - 🏳️ NE 001 | ⬇️ 1.12MB/s
+  - 🇵🇱 PL 001 | ⬇️ 1.11MB/s
+  - 🇪🇸 ES 001 | ⬇️ 1.03MB/s
+  - 🇩🇪 DE 005 | ⬇️ 1.03MB/s
 rules:
 - MATCH,PROXY
