@@ -3,37 +3,29 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇺🇸 US 001 | ⬇️ 9.68MB/s
+- name: 🇺🇸 US 001 | ⬇️ 8.53MB/s
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  server: 154.40.137.87
-  servername: www.apple.com
+  server: 104.21.79.17
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US 002 | ⬇️ 3.34MB/s
+  password: KGFBLxiBDjaCnq22ZXgQzF
+  port: 443
+  server: 166.88.186.70
   skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
+  tls: false
+  type: ss
   udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-- name: 🇺🇸 US 002 | ⬇️ 6.92MB/s
-  password: lloe5qsu194c
-  port: 44445
-  server: brd.superproxy.io
-  tls: true
-  type: http
-  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
-- name: 🇺🇸 US 003 | ⬇️ 5.84MB/s
-  port: 9443
-  server: 198.44.135.19
-  skip-cert-verify: true
-  tls: true
-  type: http
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇺🇸 US 004 | ⬇️ 4.69MB/s
+  name: 🇺🇸 US 003 | ⬇️ 2.08MB/s
   port: 443
   reality-opts:
     public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
@@ -46,301 +38,120 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦 CA 001 | ⬇️ 4.50MB/s
-  password: qXOkXQ1RuWoCcruQEaeJ9u
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇺🇸 US 004 | ⬇️ 1.68MB/s
   port: 443
-  server: 212.193.6.205
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
   skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 🇺🇸 US 005 | ⬇️ 4.41MB/s
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
+  sni: www.apple.com
   tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸 US 006 | ⬇️ 1.97MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧 GB 001 | ⬇️ 1.56MB/s
-  password: 2RXtncRmxOCPnNJvr9E2Ko
+  name: 🇯🇵 JP 001 | ⬇️ 1.45MB/s
+  password: 0B3jjobcauNj7T9MQvjvls
   port: 443
-  server: 89.125.151.127
+  server: 103.115.18.88
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 001 | ⬇️ 1.55MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 002 | ⬇️ 1.55MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 003 | ⬇️ 1.54MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 004 | ⬇️ 1.53MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 005 | ⬇️ 1.52MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 006 | ⬇️ 1.51MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 007 | ⬇️ 1.51MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 008 | ⬇️ 1.50MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 009 | ⬇️ 1.50MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 010 | ⬇️ 1.48MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇳🇱 NL 001 | ⬇️ 1.33MB/s
+  name: 🇩🇪 DE 001 | ⬇️ 1.18MB/s
   port: 443
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.228.222.89
-  servername: key-master-saver.com
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  server: ger10.starmy.store
+  servername: ger10.starmy.store
   skip-cert-verify: false
-  sni: key-master-saver.com
+  sni: ger10.starmy.store
   tls: true
   type: vless
   udp: true
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-- name: 🇳🇱 NL 002 | ⬇️ 1.31MB/s
-  password: None
-  port: 9002
-  server: 84.17.47.148
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🇩🇪 DE 002 | ⬇️ 1.11MB/s
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  ports: 443
+  server: 2.27.41.111
+  sni: de.alderfield.apruxdomain.xyz
+  type: hysteria2
+- name: 🇬🇧 GB 001 | ⬇️ 1.04MB/s
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: gb002.fjolskylduoryggisverndar.com
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: TW_2|1.2MB/s
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US 007 | ⬇️ 1.29MB/s
-  network: ws
-  port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: false
-  sni: avgobeat.org
-  tls: true
-  type: vmess
+  sni: docs.microsoft.com
+  type: anytls
   udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵 JP 001 | ⬇️ 1.10MB/s
+- name: 🇸🇬 SG 001 | ⬇️ 1.03MB/s
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  server: 23.175.24.78
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
+  server: sg001.fjolskylduoryggisverndar.com
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: c93d46252fef
-  name: 🇱🇹 LT 001 | ⬇️ 1.10MB/s
-  network: grpc
+  name: 🇩🇪 DE 003 | ⬇️ 1.01MB/s
   port: 443
   reality-opts:
-    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-    short-id: 5a315c38f545398e
-  server: 89.40.1.66
-  servername: 4f008dg.pl9.nodegate.club
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  server: 55661dt.nl9.hopnode.icu
+  servername: 55661dt.nl9.hopnode.icu
   skip-cert-verify: false
-  sni: 4f008dg.pl9.nodegate.club
+  sni: 55661dt.nl9.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-- name: 🇵🇱 PL 001 | ⬇️ 1.08MB/s
-  port: 443
-  server: 37.120.156.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵 JP 002 | ⬇️ 1.07MB/s
-  port: 443
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  server: 38.207.136.179
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵 JP 003 | ⬇️ 1.06MB/s
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: 🇨🇭 CH 001 | ⬇️ 1.05MB/s
-  port: 9443
-  server: 169.150.197.247
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🏳️ RS 001 | ⬇️ 1.02MB/s
-  port: 443
-  server: 146.70.221.18
-  skip-cert-verify: true
-  tls: true
-  type: http
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 9.68MB/s
-  - 🇺🇸 US 002 | ⬇️ 6.92MB/s
-  - 🇺🇸 US 003 | ⬇️ 5.84MB/s
-  - 🇺🇸 US 004 | ⬇️ 4.69MB/s
-  - 🇨🇦 CA 001 | ⬇️ 4.50MB/s
-  - 🇺🇸 US 005 | ⬇️ 4.41MB/s
-  - 🇺🇸 US 006 | ⬇️ 1.97MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.56MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.55MB/s
-  - 🇮🇹 IT 002 | ⬇️ 1.55MB/s
-  - 🇮🇹 IT 003 | ⬇️ 1.54MB/s
-  - 🇮🇹 IT 004 | ⬇️ 1.53MB/s
-  - 🇮🇹 IT 005 | ⬇️ 1.52MB/s
-  - 🇮🇹 IT 006 | ⬇️ 1.51MB/s
-  - 🇮🇹 IT 007 | ⬇️ 1.51MB/s
-  - 🇮🇹 IT 008 | ⬇️ 1.50MB/s
-  - 🇮🇹 IT 009 | ⬇️ 1.50MB/s
-  - 🇮🇹 IT 010 | ⬇️ 1.48MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.33MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.31MB/s
-  - 🇺🇸 US 007 | ⬇️ 1.29MB/s
-  - 🇯🇵 JP 001 | ⬇️ 1.10MB/s
-  - 🇱🇹 LT 001 | ⬇️ 1.10MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.08MB/s
-  - 🇯🇵 JP 002 | ⬇️ 1.07MB/s
-  - 🇯🇵 JP 003 | ⬇️ 1.06MB/s
-  - 🇨🇭 CH 001 | ⬇️ 1.05MB/s
-  - 🏳️ RS 001 | ⬇️ 1.02MB/s
+  - 🇺🇸 US 001 | ⬇️ 8.53MB/s
+  - 🇺🇸 US 002 | ⬇️ 3.34MB/s
+  - 🇺🇸 US 003 | ⬇️ 2.08MB/s
+  - 🇺🇸 US 004 | ⬇️ 1.68MB/s
+  - 🇯🇵 JP 001 | ⬇️ 1.45MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.18MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.11MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.04MB/s
+  - TW_2|1.2MB/s
+  - 🇸🇬 SG 001 | ⬇️ 1.03MB/s
+  - 🇩🇪 DE 003 | ⬇️ 1.01MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 9.68MB/s
-  - 🇺🇸 US 002 | ⬇️ 6.92MB/s
-  - 🇺🇸 US 003 | ⬇️ 5.84MB/s
-  - 🇺🇸 US 004 | ⬇️ 4.69MB/s
-  - 🇨🇦 CA 001 | ⬇️ 4.50MB/s
-  - 🇺🇸 US 005 | ⬇️ 4.41MB/s
-  - 🇺🇸 US 006 | ⬇️ 1.97MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.56MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.55MB/s
-  - 🇮🇹 IT 002 | ⬇️ 1.55MB/s
-  - 🇮🇹 IT 003 | ⬇️ 1.54MB/s
-  - 🇮🇹 IT 004 | ⬇️ 1.53MB/s
-  - 🇮🇹 IT 005 | ⬇️ 1.52MB/s
-  - 🇮🇹 IT 006 | ⬇️ 1.51MB/s
-  - 🇮🇹 IT 007 | ⬇️ 1.51MB/s
-  - 🇮🇹 IT 008 | ⬇️ 1.50MB/s
-  - 🇮🇹 IT 009 | ⬇️ 1.50MB/s
-  - 🇮🇹 IT 010 | ⬇️ 1.48MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.33MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.31MB/s
-  - 🇺🇸 US 007 | ⬇️ 1.29MB/s
-  - 🇯🇵 JP 001 | ⬇️ 1.10MB/s
-  - 🇱🇹 LT 001 | ⬇️ 1.10MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.08MB/s
-  - 🇯🇵 JP 002 | ⬇️ 1.07MB/s
-  - 🇯🇵 JP 003 | ⬇️ 1.06MB/s
-  - 🇨🇭 CH 001 | ⬇️ 1.05MB/s
-  - 🏳️ RS 001 | ⬇️ 1.02MB/s
+  - 🇺🇸 US 001 | ⬇️ 8.53MB/s
+  - 🇺🇸 US 002 | ⬇️ 3.34MB/s
+  - 🇺🇸 US 003 | ⬇️ 2.08MB/s
+  - 🇺🇸 US 004 | ⬇️ 1.68MB/s
+  - 🇯🇵 JP 001 | ⬇️ 1.45MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.18MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.11MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.04MB/s
+  - TW_2|1.2MB/s
+  - 🇸🇬 SG 001 | ⬇️ 1.03MB/s
+  - 🇩🇪 DE 003 | ⬇️ 1.01MB/s
 rules:
 - MATCH,PROXY
