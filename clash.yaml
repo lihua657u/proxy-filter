@@ -5,7 +5,7 @@ log-level: info
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 US 001 | ⬇️ 5.34MB/s
+  name: 🇺🇸 US 001 | ⬇️ 5.05MB/s
   port: 11371
   server: 216.122.186.24
   servername: xmfhlpy.com
@@ -17,7 +17,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 US 002 | ⬇️ 5.04MB/s
+  name: 🇺🇸 US 002 | ⬇️ 4.80MB/s
   port: 1270
   server: 216.122.186.44
   servername: xmfhlpy.com
@@ -27,23 +27,8 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 US 003 | ⬇️ 5.00MB/s
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 172.66.0.118
-  servername: 666-4sd.pages.dev
-  skip-cert-verify: false
-  sni: 666-4sd.pages.dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /
 - client-fingerprint: chrome
-  name: 🇨🇦 CA 001 | ⬇️ 4.23MB/s
+  name: 🇨🇦 CA 001 | ⬇️ 4.39MB/s
   network: ws
   port: 2096
   server: saas.sin.fan
@@ -58,9 +43,41 @@ proxies:
     headers:
       Host: vp8.1145678.xyz
     path: /p
+- name: 🇺🇸 US 003 | ⬇️ 4.28MB/s
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: russia.com
+  sni: kargar001.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: kargar001.pages.dev
+    path: /tr?ed=2560
+- name: 🇺🇸 US 004 | ⬇️ 4.26MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇨🇷 CR 001 | ⬇️ 4.08MB/s
+  network: ws
+  password: GanNiNiangJiBai-Gun
+  port: 443
+  server: 190.93.246.83
+  servername: ganniniang-hahaha.pages.dev
+  skip-cert-verify: false
+  sni: ganniniang-hahaha.pages.dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: ganniniang-hahaha.pages.dev
+    path: /
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 002 | ⬇️ 3.31MB/s
+  name: 🇨🇦 CA 002 | ⬇️ 3.74MB/s
   port: 11371
   server: 178.93.212.231
   servername: xmfhlpy.com
@@ -70,23 +87,66 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  name: 🇮🇱 IL 001 | ⬇️ 1.39MB/s
-  network: grpc
+- name: 🇺🇸 US 005 | ⬇️ 3.35MB/s
+  network: ws
+  password: zhs000666
   port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  server: c2a3fcg.de27.hopnode.icu
-  servername: c2a3fcg.de27.hopnode.icu
+  server: 172.66.0.118
+  servername: 666-4sd.pages.dev
   skip-cert-verify: false
-  sni: c2a3fcg.de27.hopnode.icu
+  sni: 666-4sd.pages.dev
   tls: true
-  type: vless
+  type: trojan
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /
+- name: 🇺🇸 US 006 | ⬇️ 1.83MB/s
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 007 | ⬇️ 1.81MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸 US 008 | ⬇️ 1.77MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸 US 009 | ⬇️ 1.75MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 001 | ⬇️ 1.41MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 🇬🇧 GB 001 | ⬇️ 1.34MB/s
+  port: 443
+  server: 84.17.50.193
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alterId: 0
   cipher: auto
   name: 🇸🇪 SE 001 | ⬇️ 1.20MB/s
@@ -99,47 +159,62 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇮🇱 IL 002 | ⬇️ 1.18MB/s
+- name: 🇩🇪 DE 001 | ⬇️ 1.17MB/s
   port: 443
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  server: 109.66.98.59
-  servername: e9cc2et.se-p1.hopnode.icu
-  skip-cert-verify: false
-  sni: e9cc2et.se-p1.hopnode.icu
+  server: 149.36.50.129
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  type: http
+- name: 🇫🇷 FR 001 | ⬇️ 1.12MB/s
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  tls: true
+  type: http
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 5.34MB/s
-  - 🇺🇸 US 002 | ⬇️ 5.04MB/s
-  - 🇺🇸 US 003 | ⬇️ 5.00MB/s
-  - 🇨🇦 CA 001 | ⬇️ 4.23MB/s
-  - 🇨🇦 CA 002 | ⬇️ 3.31MB/s
-  - 🇮🇱 IL 001 | ⬇️ 1.39MB/s
+  - 🇺🇸 US 001 | ⬇️ 5.05MB/s
+  - 🇺🇸 US 002 | ⬇️ 4.80MB/s
+  - 🇨🇦 CA 001 | ⬇️ 4.39MB/s
+  - 🇺🇸 US 003 | ⬇️ 4.28MB/s
+  - 🇺🇸 US 004 | ⬇️ 4.26MB/s
+  - 🇨🇷 CR 001 | ⬇️ 4.08MB/s
+  - 🇨🇦 CA 002 | ⬇️ 3.74MB/s
+  - 🇺🇸 US 005 | ⬇️ 3.35MB/s
+  - 🇺🇸 US 006 | ⬇️ 1.83MB/s
+  - 🇺🇸 US 007 | ⬇️ 1.81MB/s
+  - 🇺🇸 US 008 | ⬇️ 1.77MB/s
+  - 🇺🇸 US 009 | ⬇️ 1.75MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.41MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.34MB/s
   - 🇸🇪 SE 001 | ⬇️ 1.20MB/s
-  - 🇮🇱 IL 002 | ⬇️ 1.18MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.17MB/s
+  - 🇫🇷 FR 001 | ⬇️ 1.12MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 5.34MB/s
-  - 🇺🇸 US 002 | ⬇️ 5.04MB/s
-  - 🇺🇸 US 003 | ⬇️ 5.00MB/s
-  - 🇨🇦 CA 001 | ⬇️ 4.23MB/s
-  - 🇨🇦 CA 002 | ⬇️ 3.31MB/s
-  - 🇮🇱 IL 001 | ⬇️ 1.39MB/s
+  - 🇺🇸 US 001 | ⬇️ 5.05MB/s
+  - 🇺🇸 US 002 | ⬇️ 4.80MB/s
+  - 🇨🇦 CA 001 | ⬇️ 4.39MB/s
+  - 🇺🇸 US 003 | ⬇️ 4.28MB/s
+  - 🇺🇸 US 004 | ⬇️ 4.26MB/s
+  - 🇨🇷 CR 001 | ⬇️ 4.08MB/s
+  - 🇨🇦 CA 002 | ⬇️ 3.74MB/s
+  - 🇺🇸 US 005 | ⬇️ 3.35MB/s
+  - 🇺🇸 US 006 | ⬇️ 1.83MB/s
+  - 🇺🇸 US 007 | ⬇️ 1.81MB/s
+  - 🇺🇸 US 008 | ⬇️ 1.77MB/s
+  - 🇺🇸 US 009 | ⬇️ 1.75MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.41MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.34MB/s
   - 🇸🇪 SE 001 | ⬇️ 1.20MB/s
-  - 🇮🇱 IL 002 | ⬇️ 1.18MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.17MB/s
+  - 🇫🇷 FR 001 | ⬇️ 1.12MB/s
 rules:
 - MATCH,PROXY
