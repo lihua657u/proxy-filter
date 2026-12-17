@@ -4,25 +4,7 @@ mode: rule
 log-level: info
 proxies:
 - cipher: aes-256-gcm
-  name: 🇺🇸 US 001 | ⬇️ 6.17MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-us0193.shopingggg.ir
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸 US 002 | ⬇️ 6.06MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 92.113.194.9
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸 US 003 | ⬇️ 4.56MB/s
+  name: 🇺🇸 US 001 | ⬇️ 8.92MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 142.214.215.218
@@ -30,23 +12,26 @@ proxies:
   tls: false
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US 004 | ⬇️ 4.17MB/s
-  port: 1270
-  server: 68.67.199.8
-  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸 US 002 | ⬇️ 7.55MB/s
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 142.214.215.218
+  servername: cloudflare.com
   skip-cert-verify: false
-  sni: xmfhlpy.com
+  sni: cloudflare.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 001 | ⬇️ 3.84MB/s
+  name: 🇨🇦 CA 001 | ⬇️ 5.86MB/s
   port: 11371
-  server: 178.93.212.51
+  server: 178.93.212.231
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -56,199 +41,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 002 | ⬇️ 3.81MB/s
-  port: 1270
-  server: 178.93.212.125
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 003 | ⬇️ 3.78MB/s
-  port: 11371
-  server: 178.93.212.150
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 004 | ⬇️ 3.76MB/s
-  port: 11371
-  server: 178.93.212.141
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 005 | ⬇️ 3.75MB/s
-  port: 11371
-  server: 178.93.212.69
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 006 | ⬇️ 3.71MB/s
-  port: 1270
-  server: 178.93.212.98
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 007 | ⬇️ 3.66MB/s
-  port: 1270
-  server: 178.93.212.116
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 008 | ⬇️ 3.63MB/s
-  port: 11371
-  server: 178.93.212.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 009 | ⬇️ 3.61MB/s
-  port: 11371
-  server: 178.93.212.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 010 | ⬇️ 3.61MB/s
-  port: 11371
-  server: 178.93.212.123
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 011 | ⬇️ 3.55MB/s
-  port: 1270
-  server: 178.93.212.107
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 012 | ⬇️ 3.51MB/s
-  port: 1270
-  server: 178.93.212.233
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 013 | ⬇️ 3.51MB/s
-  port: 1270
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 014 | ⬇️ 3.50MB/s
-  port: 11371
-  server: 178.93.212.159
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 015 | ⬇️ 3.49MB/s
-  port: 11371
-  server: 178.93.212.96
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 016 | ⬇️ 3.46MB/s
-  port: 11371
-  server: 178.93.212.105
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 017 | ⬇️ 3.45MB/s
-  port: 11371
-  server: 178.93.212.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 018 | ⬇️ 3.42MB/s
+  name: 🇨🇦 CA 002 | ⬇️ 5.79MB/s
   port: 1270
   server: 178.93.212.170
   servername: xmfhlpy.com
@@ -260,9 +53,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 019 | ⬇️ 3.37MB/s
+  name: 🇨🇦 CA 003 | ⬇️ 5.78MB/s
   port: 1270
-  server: 178.93.212.161
+  server: 178.93.212.143
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -272,9 +65,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 020 | ⬇️ 3.34MB/s
+  name: 🇨🇦 CA 004 | ⬇️ 5.77MB/s
   port: 11371
-  server: 178.93.212.114
+  server: 178.93.212.24
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -284,81 +77,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 021 | ⬇️ 3.33MB/s
+  name: 🇨🇦 CA 005 | ⬇️ 5.76MB/s
   port: 1270
-  server: 178.93.212.80
+  server: 178.93.212.116
   servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 022 | ⬇️ 3.30MB/s
-  port: 1270
-  server: 178.93.212.224
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 023 | ⬇️ 3.25MB/s
-  port: 11371
-  server: 178.93.212.168
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 024 | ⬇️ 3.20MB/s
-  port: 1270
-  server: 178.93.212.71
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 025 | ⬇️ 3.15MB/s
-  port: 1270
-  server: 178.93.212.152
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: 🇺🇸 US 005 | ⬇️ 3.10MB/s
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 172.66.0.118
-  servername: 666-4sd.pages.dev
-  skip-cert-verify: false
-  sni: 666-4sd.pages.dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 026 | ⬇️ 2.86MB/s
+  name: 🇨🇦 CA 006 | ⬇️ 5.72MB/s
   port: 11371
   server: 178.93.212.222
   servername: xmfhlpy.com
@@ -370,9 +98,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 027 | ⬇️ 2.81MB/s
-  port: 11371
-  server: 178.93.212.231
+  name: 🇨🇦 CA 007 | ⬇️ 5.71MB/s
+  port: 1270
+  server: 178.93.212.125
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -380,87 +108,156 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 US 006 | ⬇️ 1.76MB/s
-  password: None
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸 US 007 | ⬇️ 1.75MB/s
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alpn:
-  - h2
-  client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-  name: 🇳🇱 NL 001 | ⬇️ 1.63MB/s
-  network: grpc
-  port: 443
-  server: 187.55.160.179
-  servername: alder-fen.cdn.cachefleet.com
-  skip-cert-verify: false
-  sni: alder-fen.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64823d63-d6d6-4d49-8e21-980bf0a029e1
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇮🇪 IE 001 | ⬇️ 1.59MB/s
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 54.247.229.87
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇮🇪 IE 002 | ⬇️ 1.57MB/s
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 108.129.240.236
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-  name: 🇳🇱 NL 002 | ⬇️ 1.53MB/s
-  network: grpc
-  port: 443
-  server: 187.55.160.3
-  servername: heron-glade.cdn.cachefleet.com
-  skip-cert-verify: false
-  sni: heron-glade.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: beba0174-8eaa-4061-b1db-ef1481a9b296
-- client-fingerprint: qq
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-  name: 🇳🇱 NL 003 | ⬇️ 1.51MB/s
-  network: grpc
-  port: 443
-  server: 187.55.160.9
-  servername: alder-fen.cdn.cachefleet.com
-  skip-cert-verify: false
-  sni: alder-fen.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 34d9b8a7-cb23-4f56-840f-c84f908ddaa9
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 028 | ⬇️ 1.50MB/s
+  name: 🇨🇦 CA 008 | ⬇️ 5.67MB/s
+  port: 11371
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 009 | ⬇️ 5.66MB/s
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 010 | ⬇️ 5.64MB/s
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 011 | ⬇️ 5.63MB/s
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 012 | ⬇️ 5.62MB/s
+  port: 1270
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 013 | ⬇️ 5.62MB/s
+  port: 11371
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 014 | ⬇️ 5.57MB/s
+  port: 1270
+  server: 178.93.212.224
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 015 | ⬇️ 5.57MB/s
+  port: 1270
+  server: 178.93.212.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 016 | ⬇️ 5.57MB/s
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 017 | ⬇️ 5.53MB/s
+  port: 11371
+  server: 178.93.212.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 018 | ⬇️ 5.53MB/s
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 019 | ⬇️ 5.53MB/s
+  port: 11371
+  server: 178.93.212.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 020 | ⬇️ 5.48MB/s
+  port: 1270
+  server: 178.93.212.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 021 | ⬇️ 5.47MB/s
   port: 11371
   server: 178.93.212.195
   servername: xmfhlpy.com
@@ -470,37 +267,11 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 001 | ⬇️ 1.39MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT 002 | ⬇️ 1.37MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 🇳🇱 NL 004 | ⬇️ 1.25MB/s
-  password: 'null'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - alterId: 0
   cipher: auto
-  name: 🇸🇪 SE 001 | ⬇️ 1.22MB/s
-  port: 1270
-  server: 151.247.88.44
+  name: 🇨🇦 CA 022 | ⬇️ 5.46MB/s
+  port: 11371
+  server: 178.93.212.114
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -510,7 +281,230 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇪 SE 002 | ⬇️ 1.21MB/s
+  name: 🇨🇦 CA 023 | ⬇️ 5.38MB/s
+  port: 11371
+  server: 178.93.212.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 024 | ⬇️ 5.38MB/s
+  port: 1270
+  server: 178.93.212.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 025 | ⬇️ 5.36MB/s
+  port: 11371
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 026 | ⬇️ 5.29MB/s
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 027 | ⬇️ 5.24MB/s
+  port: 11371
+  server: 178.93.212.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸 US 003 | ⬇️ 5.24MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 92.113.194.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 US 004 | ⬇️ 4.89MB/s
+  port: 1270
+  server: 68.67.199.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 028 | ⬇️ 4.71MB/s
+  port: 11371
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸 US 005 | ⬇️ 3.73MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-us0193.shopingggg.ir
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 001 | ⬇️ 1.58MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 002 | ⬇️ 1.57MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 003 | ⬇️ 1.56MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 004 | ⬇️ 1.56MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 005 | ⬇️ 1.54MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 006 | ⬇️ 1.54MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: 🇮🇱 IL 001 | ⬇️ 1.53MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  server: 109.66.98.46
+  servername: 15b171g.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: 🇮🇱 IL 002 | ⬇️ 1.53MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  server: 15b171g.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 007 | ⬇️ 1.53MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 008 | ⬇️ 1.52MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇪 SE 001 | ⬇️ 1.52MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 009 | ⬇️ 1.45MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 SE 002 | ⬇️ 1.31MB/s
   port: 11371
   server: 151.247.88.87
   servername: xmfhlpy.com
@@ -522,7 +516,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇪 SE 003 | ⬇️ 1.20MB/s
+  name: 🇸🇪 SE 003 | ⬇️ 1.30MB/s
+  port: 1270
+  server: 151.247.88.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 SE 004 | ⬇️ 1.30MB/s
   port: 1270
   server: 151.247.88.8
   servername: xmfhlpy.com
@@ -532,72 +538,39 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  name: 🇪🇪 EE 001 | ⬇️ 1.20MB/s
-  network: ws
-  port: 8443
-  server: 5.45.119.170
-  servername: 1.proxy2.us.ci.
-  skip-cert-verify: false
-  sni: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-    path: /?ed=2560
-- name: 🇳🇱 NL 005 | ⬇️ 1.17MB/s
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪 DE 001 | ⬇️ 1.10MB/s
-  password: 'null'
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇮🇱 IL 001 | ⬇️ 1.06MB/s
-  port: 443
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  server: 109.66.98.59
-  servername: e9cc2et.se-p1.hopnode.icu
-  skip-cert-verify: false
-  sni: e9cc2et.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT 010 | ⬇️ 1.29MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
 - client-fingerprint: chrome
-  name: 🇳🇴 NO 001 | ⬇️ 1.06MB/s
-  network: ws
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  port: 8443
-  server: 194.5.98.83
-  servername: likejennie.pages.dev
+  flow: xtls-rprx-vision
+  name: 🇸🇪 SE 005 | ⬇️ 1.16MB/s
+  port: 25346
+  reality-opts:
+    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
+    short-id: f4b172a5760c2a5a
+  server: fi12.h1cloud.net
+  servername: cdn-fi.floweb.club
   skip-cert-verify: false
-  sni: likejennie.pages.dev
+  sni: cdn-fi.floweb.club
   tls: true
-  type: trojan
+  type: vless
   udp: true
-  ws-opts:
-    path: /
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰 HK 001 | ⬇️ 1.03MB/s
+  password: 4b6bc6ca5a8dc860
+  port: 18888
+  server: 43.154.98.199
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇵🇱 PL 001 | ⬇️ 1.05MB/s
+  name: 🇵🇱 PL 001 | ⬇️ 1.02MB/s
   network: ws
   port: 2096
   server: 31.77.75.78.sslip.io
@@ -610,154 +583,120 @@ proxies:
   uuid: 55eb34d8-5d1a-4417-9ef8-93d7afdbf721
   ws-opts:
     path: /ws
-- name: 🇪🇪 EE 002 | ⬇️ 1.05MB/s
-  port: 9443
-  server: 95.153.32.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇵🇱 PL 002 | ⬇️ 1.03MB/s
-  password: 'null'
-  port: 443
-  server: 151.115.54.133
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- client-fingerprint: firefox
-  name: 🇳🇱 NL 006 | ⬇️ 1.02MB/s
-  port: 443
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  server: 13.141.51.162
-  servername: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  sni: 55661dt.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 6.17MB/s
-  - 🇺🇸 US 002 | ⬇️ 6.06MB/s
-  - 🇺🇸 US 003 | ⬇️ 4.56MB/s
-  - 🇺🇸 US 004 | ⬇️ 4.17MB/s
-  - 🇨🇦 CA 001 | ⬇️ 3.84MB/s
-  - 🇨🇦 CA 002 | ⬇️ 3.81MB/s
-  - 🇨🇦 CA 003 | ⬇️ 3.78MB/s
-  - 🇨🇦 CA 004 | ⬇️ 3.76MB/s
-  - 🇨🇦 CA 005 | ⬇️ 3.75MB/s
-  - 🇨🇦 CA 006 | ⬇️ 3.71MB/s
-  - 🇨🇦 CA 007 | ⬇️ 3.66MB/s
-  - 🇨🇦 CA 008 | ⬇️ 3.63MB/s
-  - 🇨🇦 CA 009 | ⬇️ 3.61MB/s
-  - 🇨🇦 CA 010 | ⬇️ 3.61MB/s
-  - 🇨🇦 CA 011 | ⬇️ 3.55MB/s
-  - 🇨🇦 CA 012 | ⬇️ 3.51MB/s
-  - 🇨🇦 CA 013 | ⬇️ 3.51MB/s
-  - 🇨🇦 CA 014 | ⬇️ 3.50MB/s
-  - 🇨🇦 CA 015 | ⬇️ 3.49MB/s
-  - 🇨🇦 CA 016 | ⬇️ 3.46MB/s
-  - 🇨🇦 CA 017 | ⬇️ 3.45MB/s
-  - 🇨🇦 CA 018 | ⬇️ 3.42MB/s
-  - 🇨🇦 CA 019 | ⬇️ 3.37MB/s
-  - 🇨🇦 CA 020 | ⬇️ 3.34MB/s
-  - 🇨🇦 CA 021 | ⬇️ 3.33MB/s
-  - 🇨🇦 CA 022 | ⬇️ 3.30MB/s
-  - 🇨🇦 CA 023 | ⬇️ 3.25MB/s
-  - 🇨🇦 CA 024 | ⬇️ 3.20MB/s
-  - 🇨🇦 CA 025 | ⬇️ 3.15MB/s
-  - 🇺🇸 US 005 | ⬇️ 3.10MB/s
-  - 🇨🇦 CA 026 | ⬇️ 2.86MB/s
-  - 🇨🇦 CA 027 | ⬇️ 2.81MB/s
-  - 🇺🇸 US 006 | ⬇️ 1.76MB/s
-  - 🇺🇸 US 007 | ⬇️ 1.75MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.63MB/s
-  - 🇮🇪 IE 001 | ⬇️ 1.59MB/s
-  - 🇮🇪 IE 002 | ⬇️ 1.57MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.53MB/s
-  - 🇳🇱 NL 003 | ⬇️ 1.51MB/s
-  - 🇨🇦 CA 028 | ⬇️ 1.50MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.39MB/s
-  - 🇮🇹 IT 002 | ⬇️ 1.37MB/s
-  - 🇳🇱 NL 004 | ⬇️ 1.25MB/s
-  - 🇸🇪 SE 001 | ⬇️ 1.22MB/s
-  - 🇸🇪 SE 002 | ⬇️ 1.21MB/s
-  - 🇸🇪 SE 003 | ⬇️ 1.20MB/s
-  - 🇪🇪 EE 001 | ⬇️ 1.20MB/s
-  - 🇳🇱 NL 005 | ⬇️ 1.17MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
-  - 🇮🇱 IL 001 | ⬇️ 1.06MB/s
-  - 🇳🇴 NO 001 | ⬇️ 1.06MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.05MB/s
-  - 🇪🇪 EE 002 | ⬇️ 1.05MB/s
-  - 🇵🇱 PL 002 | ⬇️ 1.03MB/s
-  - 🇳🇱 NL 006 | ⬇️ 1.02MB/s
+  - 🇺🇸 US 001 | ⬇️ 8.92MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.55MB/s
+  - 🇨🇦 CA 001 | ⬇️ 5.86MB/s
+  - 🇨🇦 CA 002 | ⬇️ 5.79MB/s
+  - 🇨🇦 CA 003 | ⬇️ 5.78MB/s
+  - 🇨🇦 CA 004 | ⬇️ 5.77MB/s
+  - 🇨🇦 CA 005 | ⬇️ 5.76MB/s
+  - 🇨🇦 CA 006 | ⬇️ 5.72MB/s
+  - 🇨🇦 CA 007 | ⬇️ 5.71MB/s
+  - 🇨🇦 CA 008 | ⬇️ 5.67MB/s
+  - 🇨🇦 CA 009 | ⬇️ 5.66MB/s
+  - 🇨🇦 CA 010 | ⬇️ 5.64MB/s
+  - 🇨🇦 CA 011 | ⬇️ 5.63MB/s
+  - 🇨🇦 CA 012 | ⬇️ 5.62MB/s
+  - 🇨🇦 CA 013 | ⬇️ 5.62MB/s
+  - 🇨🇦 CA 014 | ⬇️ 5.57MB/s
+  - 🇨🇦 CA 015 | ⬇️ 5.57MB/s
+  - 🇨🇦 CA 016 | ⬇️ 5.57MB/s
+  - 🇨🇦 CA 017 | ⬇️ 5.53MB/s
+  - 🇨🇦 CA 018 | ⬇️ 5.53MB/s
+  - 🇨🇦 CA 019 | ⬇️ 5.53MB/s
+  - 🇨🇦 CA 020 | ⬇️ 5.48MB/s
+  - 🇨🇦 CA 021 | ⬇️ 5.47MB/s
+  - 🇨🇦 CA 022 | ⬇️ 5.46MB/s
+  - 🇨🇦 CA 023 | ⬇️ 5.38MB/s
+  - 🇨🇦 CA 024 | ⬇️ 5.38MB/s
+  - 🇨🇦 CA 025 | ⬇️ 5.36MB/s
+  - 🇨🇦 CA 026 | ⬇️ 5.29MB/s
+  - 🇨🇦 CA 027 | ⬇️ 5.24MB/s
+  - 🇺🇸 US 003 | ⬇️ 5.24MB/s
+  - 🇺🇸 US 004 | ⬇️ 4.89MB/s
+  - 🇨🇦 CA 028 | ⬇️ 4.71MB/s
+  - 🇺🇸 US 005 | ⬇️ 3.73MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.58MB/s
+  - 🇮🇹 IT 002 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 003 | ⬇️ 1.56MB/s
+  - 🇮🇹 IT 004 | ⬇️ 1.56MB/s
+  - 🇮🇹 IT 005 | ⬇️ 1.54MB/s
+  - 🇮🇹 IT 006 | ⬇️ 1.54MB/s
+  - 🇮🇱 IL 001 | ⬇️ 1.53MB/s
+  - 🇮🇱 IL 002 | ⬇️ 1.53MB/s
+  - 🇮🇹 IT 007 | ⬇️ 1.53MB/s
+  - 🇮🇹 IT 008 | ⬇️ 1.52MB/s
+  - 🇸🇪 SE 001 | ⬇️ 1.52MB/s
+  - 🇮🇹 IT 009 | ⬇️ 1.45MB/s
+  - 🇸🇪 SE 002 | ⬇️ 1.31MB/s
+  - 🇸🇪 SE 003 | ⬇️ 1.30MB/s
+  - 🇸🇪 SE 004 | ⬇️ 1.30MB/s
+  - 🇮🇹 IT 010 | ⬇️ 1.29MB/s
+  - 🇸🇪 SE 005 | ⬇️ 1.16MB/s
+  - 🇭🇰 HK 001 | ⬇️ 1.03MB/s
+  - 🇵🇱 PL 001 | ⬇️ 1.02MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 6.17MB/s
-  - 🇺🇸 US 002 | ⬇️ 6.06MB/s
-  - 🇺🇸 US 003 | ⬇️ 4.56MB/s
-  - 🇺🇸 US 004 | ⬇️ 4.17MB/s
-  - 🇨🇦 CA 001 | ⬇️ 3.84MB/s
-  - 🇨🇦 CA 002 | ⬇️ 3.81MB/s
-  - 🇨🇦 CA 003 | ⬇️ 3.78MB/s
-  - 🇨🇦 CA 004 | ⬇️ 3.76MB/s
-  - 🇨🇦 CA 005 | ⬇️ 3.75MB/s
-  - 🇨🇦 CA 006 | ⬇️ 3.71MB/s
-  - 🇨🇦 CA 007 | ⬇️ 3.66MB/s
-  - 🇨🇦 CA 008 | ⬇️ 3.63MB/s
-  - 🇨🇦 CA 009 | ⬇️ 3.61MB/s
-  - 🇨🇦 CA 010 | ⬇️ 3.61MB/s
-  - 🇨🇦 CA 011 | ⬇️ 3.55MB/s
-  - 🇨🇦 CA 012 | ⬇️ 3.51MB/s
-  - 🇨🇦 CA 013 | ⬇️ 3.51MB/s
-  - 🇨🇦 CA 014 | ⬇️ 3.50MB/s
-  - 🇨🇦 CA 015 | ⬇️ 3.49MB/s
-  - 🇨🇦 CA 016 | ⬇️ 3.46MB/s
-  - 🇨🇦 CA 017 | ⬇️ 3.45MB/s
-  - 🇨🇦 CA 018 | ⬇️ 3.42MB/s
-  - 🇨🇦 CA 019 | ⬇️ 3.37MB/s
-  - 🇨🇦 CA 020 | ⬇️ 3.34MB/s
-  - 🇨🇦 CA 021 | ⬇️ 3.33MB/s
-  - 🇨🇦 CA 022 | ⬇️ 3.30MB/s
-  - 🇨🇦 CA 023 | ⬇️ 3.25MB/s
-  - 🇨🇦 CA 024 | ⬇️ 3.20MB/s
-  - 🇨🇦 CA 025 | ⬇️ 3.15MB/s
-  - 🇺🇸 US 005 | ⬇️ 3.10MB/s
-  - 🇨🇦 CA 026 | ⬇️ 2.86MB/s
-  - 🇨🇦 CA 027 | ⬇️ 2.81MB/s
-  - 🇺🇸 US 006 | ⬇️ 1.76MB/s
-  - 🇺🇸 US 007 | ⬇️ 1.75MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.63MB/s
-  - 🇮🇪 IE 001 | ⬇️ 1.59MB/s
-  - 🇮🇪 IE 002 | ⬇️ 1.57MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.53MB/s
-  - 🇳🇱 NL 003 | ⬇️ 1.51MB/s
-  - 🇨🇦 CA 028 | ⬇️ 1.50MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.39MB/s
-  - 🇮🇹 IT 002 | ⬇️ 1.37MB/s
-  - 🇳🇱 NL 004 | ⬇️ 1.25MB/s
-  - 🇸🇪 SE 001 | ⬇️ 1.22MB/s
-  - 🇸🇪 SE 002 | ⬇️ 1.21MB/s
-  - 🇸🇪 SE 003 | ⬇️ 1.20MB/s
-  - 🇪🇪 EE 001 | ⬇️ 1.20MB/s
-  - 🇳🇱 NL 005 | ⬇️ 1.17MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
-  - 🇮🇱 IL 001 | ⬇️ 1.06MB/s
-  - 🇳🇴 NO 001 | ⬇️ 1.06MB/s
-  - 🇵🇱 PL 001 | ⬇️ 1.05MB/s
-  - 🇪🇪 EE 002 | ⬇️ 1.05MB/s
-  - 🇵🇱 PL 002 | ⬇️ 1.03MB/s
-  - 🇳🇱 NL 006 | ⬇️ 1.02MB/s
+  - 🇺🇸 US 001 | ⬇️ 8.92MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.55MB/s
+  - 🇨🇦 CA 001 | ⬇️ 5.86MB/s
+  - 🇨🇦 CA 002 | ⬇️ 5.79MB/s
+  - 🇨🇦 CA 003 | ⬇️ 5.78MB/s
+  - 🇨🇦 CA 004 | ⬇️ 5.77MB/s
+  - 🇨🇦 CA 005 | ⬇️ 5.76MB/s
+  - 🇨🇦 CA 006 | ⬇️ 5.72MB/s
+  - 🇨🇦 CA 007 | ⬇️ 5.71MB/s
+  - 🇨🇦 CA 008 | ⬇️ 5.67MB/s
+  - 🇨🇦 CA 009 | ⬇️ 5.66MB/s
+  - 🇨🇦 CA 010 | ⬇️ 5.64MB/s
+  - 🇨🇦 CA 011 | ⬇️ 5.63MB/s
+  - 🇨🇦 CA 012 | ⬇️ 5.62MB/s
+  - 🇨🇦 CA 013 | ⬇️ 5.62MB/s
+  - 🇨🇦 CA 014 | ⬇️ 5.57MB/s
+  - 🇨🇦 CA 015 | ⬇️ 5.57MB/s
+  - 🇨🇦 CA 016 | ⬇️ 5.57MB/s
+  - 🇨🇦 CA 017 | ⬇️ 5.53MB/s
+  - 🇨🇦 CA 018 | ⬇️ 5.53MB/s
+  - 🇨🇦 CA 019 | ⬇️ 5.53MB/s
+  - 🇨🇦 CA 020 | ⬇️ 5.48MB/s
+  - 🇨🇦 CA 021 | ⬇️ 5.47MB/s
+  - 🇨🇦 CA 022 | ⬇️ 5.46MB/s
+  - 🇨🇦 CA 023 | ⬇️ 5.38MB/s
+  - 🇨🇦 CA 024 | ⬇️ 5.38MB/s
+  - 🇨🇦 CA 025 | ⬇️ 5.36MB/s
+  - 🇨🇦 CA 026 | ⬇️ 5.29MB/s
+  - 🇨🇦 CA 027 | ⬇️ 5.24MB/s
+  - 🇺🇸 US 003 | ⬇️ 5.24MB/s
+  - 🇺🇸 US 004 | ⬇️ 4.89MB/s
+  - 🇨🇦 CA 028 | ⬇️ 4.71MB/s
+  - 🇺🇸 US 005 | ⬇️ 3.73MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.58MB/s
+  - 🇮🇹 IT 002 | ⬇️ 1.57MB/s
+  - 🇮🇹 IT 003 | ⬇️ 1.56MB/s
+  - 🇮🇹 IT 004 | ⬇️ 1.56MB/s
+  - 🇮🇹 IT 005 | ⬇️ 1.54MB/s
+  - 🇮🇹 IT 006 | ⬇️ 1.54MB/s
+  - 🇮🇱 IL 001 | ⬇️ 1.53MB/s
+  - 🇮🇱 IL 002 | ⬇️ 1.53MB/s
+  - 🇮🇹 IT 007 | ⬇️ 1.53MB/s
+  - 🇮🇹 IT 008 | ⬇️ 1.52MB/s
+  - 🇸🇪 SE 001 | ⬇️ 1.52MB/s
+  - 🇮🇹 IT 009 | ⬇️ 1.45MB/s
+  - 🇸🇪 SE 002 | ⬇️ 1.31MB/s
+  - 🇸🇪 SE 003 | ⬇️ 1.30MB/s
+  - 🇸🇪 SE 004 | ⬇️ 1.30MB/s
+  - 🇮🇹 IT 010 | ⬇️ 1.29MB/s
+  - 🇸🇪 SE 005 | ⬇️ 1.16MB/s
+  - 🇭🇰 HK 001 | ⬇️ 1.03MB/s
+  - 🇵🇱 PL 001 | ⬇️ 1.02MB/s
 rules:
 - MATCH,PROXY
