@@ -5,9 +5,142 @@ log-level: info
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 US 001 | ⬇️ 3.29MB/s
+  name: 🇬🇧 GB 001 | ⬇️ 7.19MB/s
+  port: 1270
+  server: 176.126.194.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 US 001 | ⬇️ 7.15MB/s
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 002 | ⬇️ 7.06MB/s
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 003 | ⬇️ 6.84MB/s
+  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+  port: 10022
+  server: noded13.gykisjdcth.top
+  sni: noded13.gykisjdcth.top
+  type: anytls
+  udp: true
+- name: 🇺🇸 US 004 | ⬇️ 6.27MB/s
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 005 | ⬇️ 5.75MB/s
+  password: c04f2d81-255f-454f-a27e-d5e671b9a807
+  port: 10022
+  server: noded14.gykisjdcth.top
+  sni: noded14.gykisjdcth.top
+  type: anytls
+  udp: true
+- name: 🇺🇸 US 006 | ⬇️ 5.37MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 GB 002 | ⬇️ 4.83MB/s
   port: 11371
-  server: 173.232.182.114
+  server: 185.122.130.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 US 007 | ⬇️ 3.48MB/s
+  port: 1270
+  server: 173.232.182.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 US 008 | ⬇️ 3.16MB/s
+  port: 1270
+  server: 173.232.182.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 US 009 | ⬇️ 3.02MB/s
+  port: 1270
+  server: 76.9.109.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇲🇽 MX 001 | ⬇️ 2.61MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.20.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇲🇽 MX 002 | ⬇️ 2.60MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.20.27
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 US 010 | ⬇️ 1.14MB/s
+  port: 11371
+  server: 188.221.171.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 FR 001 | ⬇️ 1.12MB/s
+  port: 1270
+  server: 178.93.91.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪 BE 001 | ⬇️ 1.11MB/s
+  port: 1270
+  server: 82.152.192.45
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 DE 001 | ⬇️ 1.10MB/s
+  port: 1270
+  server: 64.204.147.197
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹 IT 001 | ⬇️ 1.03MB/s
+  port: 11371
+  server: 202.50.253.141
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -17,13 +150,47 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 3.29MB/s
+  - 🇬🇧 GB 001 | ⬇️ 7.19MB/s
+  - 🇺🇸 US 001 | ⬇️ 7.15MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.06MB/s
+  - 🇺🇸 US 003 | ⬇️ 6.84MB/s
+  - 🇺🇸 US 004 | ⬇️ 6.27MB/s
+  - 🇺🇸 US 005 | ⬇️ 5.75MB/s
+  - 🇺🇸 US 006 | ⬇️ 5.37MB/s
+  - 🇬🇧 GB 002 | ⬇️ 4.83MB/s
+  - 🇺🇸 US 007 | ⬇️ 3.48MB/s
+  - 🇺🇸 US 008 | ⬇️ 3.16MB/s
+  - 🇺🇸 US 009 | ⬇️ 3.02MB/s
+  - 🇲🇽 MX 001 | ⬇️ 2.61MB/s
+  - 🇲🇽 MX 002 | ⬇️ 2.60MB/s
+  - 🇺🇸 US 010 | ⬇️ 1.14MB/s
+  - 🇫🇷 FR 001 | ⬇️ 1.12MB/s
+  - 🇧🇪 BE 001 | ⬇️ 1.11MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.03MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 3.29MB/s
+  - 🇬🇧 GB 001 | ⬇️ 7.19MB/s
+  - 🇺🇸 US 001 | ⬇️ 7.15MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.06MB/s
+  - 🇺🇸 US 003 | ⬇️ 6.84MB/s
+  - 🇺🇸 US 004 | ⬇️ 6.27MB/s
+  - 🇺🇸 US 005 | ⬇️ 5.75MB/s
+  - 🇺🇸 US 006 | ⬇️ 5.37MB/s
+  - 🇬🇧 GB 002 | ⬇️ 4.83MB/s
+  - 🇺🇸 US 007 | ⬇️ 3.48MB/s
+  - 🇺🇸 US 008 | ⬇️ 3.16MB/s
+  - 🇺🇸 US 009 | ⬇️ 3.02MB/s
+  - 🇲🇽 MX 001 | ⬇️ 2.61MB/s
+  - 🇲🇽 MX 002 | ⬇️ 2.60MB/s
+  - 🇺🇸 US 010 | ⬇️ 1.14MB/s
+  - 🇫🇷 FR 001 | ⬇️ 1.12MB/s
+  - 🇧🇪 BE 001 | ⬇️ 1.11MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
+  - 🇮🇹 IT 001 | ⬇️ 1.03MB/s
 rules:
 - MATCH,PROXY
