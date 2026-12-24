@@ -3,35 +3,138 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- cipher: aes-256-gcm
-  name: 🇺🇸 US 001 | ⬇️ 3.53MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.32.9
-  type: ss
+- name: 🇺🇸 US 001 | ⬇️ 9.22MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 US 002 | ⬇️ 3.02MB/s
-  port: 11371
-  server: 40.27.216.51
+  name: 🇲🇽 MX 001 | ⬇️ 2.63MB/s
+  port: 1270
+  server: 151.242.20.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 US 002 | ⬇️ 2.53MB/s
+  password: b1685d32-6be0-4274-9625-323109811173
+  port: 10022
+  server: noded16.gykisjdcth.top
+  sni: noded16.gykisjdcth.top
+  type: anytls
+  udp: true
+- name: 🇺🇸 US 003 | ⬇️ 1.97MB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 004 | ⬇️ 1.29MB/s
+  port: 9443
+  server: 181.215.52.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱 NL 001 | ⬇️ 1.28MB/s
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇩🇪 DE 001 | ⬇️ 1.19MB/s
+  password: 'null'
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇱🇺 LU 001 | ⬇️ 1.13MB/s
+  port: 443
+  server: 185.221.132.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇨🇱 CL 001 | ⬇️ 1.07MB/s
+  port: 9443
+  server: 149.88.104.225
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇩🇪 DE 002 | ⬇️ 1.02MB/s
+  network: ws
+  port: 443
+  server: 130.17.13.115
+  servername: app-base-njw3ky.pages.dev
+  skip-cert-verify: true
+  sni: app-base-njw3ky.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=130.17.13.115:443
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇷 FR 001 | ⬇️ 1.01MB/s
+  network: ws
+  port: 443
+  server: 147.90.14.132
+  servername: app-base-njw3ky.pages.dev
+  skip-cert-verify: true
+  sni: app-base-njw3ky.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=147.90.14.132:443
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 3.53MB/s
-  - 🇺🇸 US 002 | ⬇️ 3.02MB/s
+  - 🇺🇸 US 001 | ⬇️ 9.22MB/s
+  - 🇲🇽 MX 001 | ⬇️ 2.63MB/s
+  - 🇺🇸 US 002 | ⬇️ 2.53MB/s
+  - 🇺🇸 US 003 | ⬇️ 1.97MB/s
+  - 🇺🇸 US 004 | ⬇️ 1.29MB/s
+  - 🇳🇱 NL 001 | ⬇️ 1.28MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.19MB/s
+  - 🇱🇺 LU 001 | ⬇️ 1.13MB/s
+  - 🇨🇱 CL 001 | ⬇️ 1.07MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.02MB/s
+  - 🇫🇷 FR 001 | ⬇️ 1.01MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 3.53MB/s
-  - 🇺🇸 US 002 | ⬇️ 3.02MB/s
+  - 🇺🇸 US 001 | ⬇️ 9.22MB/s
+  - 🇲🇽 MX 001 | ⬇️ 2.63MB/s
+  - 🇺🇸 US 002 | ⬇️ 2.53MB/s
+  - 🇺🇸 US 003 | ⬇️ 1.97MB/s
+  - 🇺🇸 US 004 | ⬇️ 1.29MB/s
+  - 🇳🇱 NL 001 | ⬇️ 1.28MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.19MB/s
+  - 🇱🇺 LU 001 | ⬇️ 1.13MB/s
+  - 🇨🇱 CL 001 | ⬇️ 1.07MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.02MB/s
+  - 🇫🇷 FR 001 | ⬇️ 1.01MB/s
 rules:
 - MATCH,PROXY
