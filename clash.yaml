@@ -3,74 +3,80 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 US 001 | ⬇️ 4.72MB/s
-  port: 9443
-  server: 198.44.141.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸 US 002 | ⬇️ 2.00MB/s
+- name: US - zhuhai.uk 10
+  password: 'null'
   port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇨🇦 CA 001 | ⬇️ 2.00MB/s
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸 US 003 | ⬇️ 1.99MB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸 US 004 | ⬇️ 1.92MB/s
-  password: None
-  port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.213
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
+- name: US - zhuhai.uk 02
+  port: 9443
+  server: 154.47.25.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US - zhuhai.uk 07
+  port: 9443
+  server: 198.44.137.35
+  skip-cert-verify: true
+  tls: true
+  type: http
 - cipher: aes-256-gcm
-  name: 🇩🇪 DE 001 | ⬇️ 1.59MB/s
+  name: 罗马尼亚 V2CROSS.COM
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.177.109.35
+  server: 188.208.48.9
   type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 DE 002 | ⬇️ 1.58MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 3.127.220.86
-  type: ss
-  udp: true
-- name: 🇳🇱 NL 001 | ⬇️ 1.18MB/s
-  port: 9002
-  server: 84.17.47.124
+- name: US - zhuhai.uk 08
+  port: 9443
+  server: 198.44.138.27
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇳🇱 NL 002 | ⬇️ 1.18MB/s
-  port: 9002
-  server: 84.17.47.126
+- name: US - zhuhai.uk 04
+  port: 9443
+  server: 198.44.159.27
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇳🇱 NL 003 | ⬇️ 1.16MB/s
-  port: 9002
-  server: 84.17.47.148
+- name: US - zhuhai.uk 05
+  port: 9443
+  server: 23.161.192.81
   skip-cert-verify: true
   tls: true
   type: http
+- name: JP - zhuhai.uk
+  port: 8443
+  server: 64.176.51.83
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: NL_1|1.0MB/s
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  ports: 47751
+  server: 172.239.237.61
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 IT 001 | ⬇️ 1.14MB/s
+  name: 美国 加州 2
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 加州
   port: 11371
-  server: 202.50.253.69
+  server: 64.204.147.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -80,33 +86,33 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 4.72MB/s
-  - 🇺🇸 US 002 | ⬇️ 2.00MB/s
-  - 🇨🇦 CA 001 | ⬇️ 2.00MB/s
-  - 🇺🇸 US 003 | ⬇️ 1.99MB/s
-  - 🇺🇸 US 004 | ⬇️ 1.92MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.59MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.58MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.18MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.18MB/s
-  - 🇳🇱 NL 003 | ⬇️ 1.16MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.14MB/s
+  - US - zhuhai.uk 10
+  - US - zhuhai.uk 02
+  - US - zhuhai.uk 07
+  - 罗马尼亚 V2CROSS.COM
+  - US - zhuhai.uk 08
+  - US - zhuhai.uk 04
+  - US - zhuhai.uk 05
+  - JP - zhuhai.uk
+  - NL_1|1.0MB/s
+  - 美国 加州 2
+  - 美国 加州
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 4.72MB/s
-  - 🇺🇸 US 002 | ⬇️ 2.00MB/s
-  - 🇨🇦 CA 001 | ⬇️ 2.00MB/s
-  - 🇺🇸 US 003 | ⬇️ 1.99MB/s
-  - 🇺🇸 US 004 | ⬇️ 1.92MB/s
-  - 🇩🇪 DE 001 | ⬇️ 1.59MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.58MB/s
-  - 🇳🇱 NL 001 | ⬇️ 1.18MB/s
-  - 🇳🇱 NL 002 | ⬇️ 1.18MB/s
-  - 🇳🇱 NL 003 | ⬇️ 1.16MB/s
-  - 🇮🇹 IT 001 | ⬇️ 1.14MB/s
+  - US - zhuhai.uk 10
+  - US - zhuhai.uk 02
+  - US - zhuhai.uk 07
+  - 罗马尼亚 V2CROSS.COM
+  - US - zhuhai.uk 08
+  - US - zhuhai.uk 04
+  - US - zhuhai.uk 05
+  - JP - zhuhai.uk
+  - NL_1|1.0MB/s
+  - 美国 加州 2
+  - 美国 加州
 rules:
 - MATCH,PROXY
