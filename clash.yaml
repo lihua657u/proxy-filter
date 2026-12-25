@@ -3,82 +3,93 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 DE 001 | ⬇️ 1.10MB/s
-  port: 1270
-  server: 64.204.147.53
-  servername: xmfhlpy.com
+- name: 🇺🇸 US 001 | ⬇️ 8.41MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: http
+  username: 'null'
+- name: 🇺🇸 US 002 | ⬇️ 7.90MB/s
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸 US 003 | ⬇️ 7.85MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸 US 004 | ⬇️ 7.67MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸 US 005 | ⬇️ 7.62MB/s
+  password: None
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸 US 006 | ⬇️ 7.07MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 GB 001 | ⬇️ 1.08MB/s
+  name: 🇬🇧 GB 001 | ⬇️ 1.18MB/s
   port: 1270
   server: 82.153.62.44
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 DE 002 | ⬇️ 1.07MB/s
-  port: 1270
-  server: 64.204.147.161
-  servername: xmfhlpy.com
+- name: 🇨🇦 CA 001 | ⬇️ 1.07MB/s
+  port: 443
+  server: 142.44.210.129
+  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG 001 | ⬇️ 1.04MB/s
-  port: 1270
-  server: 91.124.168.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG 002 | ⬇️ 1.03MB/s
-  port: 1270
-  server: 91.124.168.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG 003 | ⬇️ 1.01MB/s
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: http
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.08MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.07MB/s
-  - 🇸🇬 SG 001 | ⬇️ 1.04MB/s
-  - 🇸🇬 SG 002 | ⬇️ 1.03MB/s
-  - 🇸🇬 SG 003 | ⬇️ 1.01MB/s
+  - 🇺🇸 US 001 | ⬇️ 8.41MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.90MB/s
+  - 🇺🇸 US 003 | ⬇️ 7.85MB/s
+  - 🇺🇸 US 004 | ⬇️ 7.67MB/s
+  - 🇺🇸 US 005 | ⬇️ 7.62MB/s
+  - 🇺🇸 US 006 | ⬇️ 7.07MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.18MB/s
+  - 🇨🇦 CA 001 | ⬇️ 1.07MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.08MB/s
-  - 🇩🇪 DE 002 | ⬇️ 1.07MB/s
-  - 🇸🇬 SG 001 | ⬇️ 1.04MB/s
-  - 🇸🇬 SG 002 | ⬇️ 1.03MB/s
-  - 🇸🇬 SG 003 | ⬇️ 1.01MB/s
+  - 🇺🇸 US 001 | ⬇️ 8.41MB/s
+  - 🇺🇸 US 002 | ⬇️ 7.90MB/s
+  - 🇺🇸 US 003 | ⬇️ 7.85MB/s
+  - 🇺🇸 US 004 | ⬇️ 7.67MB/s
+  - 🇺🇸 US 005 | ⬇️ 7.62MB/s
+  - 🇺🇸 US 006 | ⬇️ 7.07MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.18MB/s
+  - 🇨🇦 CA 001 | ⬇️ 1.07MB/s
 rules:
 - MATCH,PROXY
