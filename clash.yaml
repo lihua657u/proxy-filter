@@ -3,69 +3,9 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: US - zhuhai.uk 10
-  password: 'null'
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: US - zhuhai.uk 02
-  port: 9443
-  server: 154.47.25.78
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: US - zhuhai.uk 07
-  port: 9443
-  server: 198.44.137.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: 罗马尼亚 V2CROSS.COM
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.208.48.9
-  type: ss
-- name: US - zhuhai.uk 08
-  port: 9443
-  server: 198.44.138.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: US - zhuhai.uk 04
-  port: 9443
-  server: 198.44.159.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: US - zhuhai.uk 05
-  port: 9443
-  server: 23.161.192.81
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: JP - zhuhai.uk
-  port: 8443
-  server: 64.176.51.83
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: NL_1|1.0MB/s
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  ports: 47751
-  server: 172.239.237.61
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: 美国 加州 2
+  name: 🇩🇪 DE 001 | ⬇️ 1.10MB/s
   port: 1270
   server: 64.204.147.53
   servername: xmfhlpy.com
@@ -74,9 +14,45 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 美国 加州
+  name: 🇬🇧 GB 001 | ⬇️ 1.08MB/s
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 DE 002 | ⬇️ 1.07MB/s
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG 001 | ⬇️ 1.04MB/s
+  port: 1270
+  server: 91.124.168.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG 002 | ⬇️ 1.03MB/s
+  port: 1270
+  server: 91.124.168.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG 003 | ⬇️ 1.01MB/s
   port: 11371
-  server: 64.204.147.69
+  server: 91.124.168.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -86,33 +62,23 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - US - zhuhai.uk 10
-  - US - zhuhai.uk 02
-  - US - zhuhai.uk 07
-  - 罗马尼亚 V2CROSS.COM
-  - US - zhuhai.uk 08
-  - US - zhuhai.uk 04
-  - US - zhuhai.uk 05
-  - JP - zhuhai.uk
-  - NL_1|1.0MB/s
-  - 美国 加州 2
-  - 美国 加州
+  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.08MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.07MB/s
+  - 🇸🇬 SG 001 | ⬇️ 1.04MB/s
+  - 🇸🇬 SG 002 | ⬇️ 1.03MB/s
+  - 🇸🇬 SG 003 | ⬇️ 1.01MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - US - zhuhai.uk 10
-  - US - zhuhai.uk 02
-  - US - zhuhai.uk 07
-  - 罗马尼亚 V2CROSS.COM
-  - US - zhuhai.uk 08
-  - US - zhuhai.uk 04
-  - US - zhuhai.uk 05
-  - JP - zhuhai.uk
-  - NL_1|1.0MB/s
-  - 美国 加州 2
-  - 美国 加州
+  - 🇩🇪 DE 001 | ⬇️ 1.10MB/s
+  - 🇬🇧 GB 001 | ⬇️ 1.08MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.07MB/s
+  - 🇸🇬 SG 001 | ⬇️ 1.04MB/s
+  - 🇸🇬 SG 002 | ⬇️ 1.03MB/s
+  - 🇸🇬 SG 003 | ⬇️ 1.01MB/s
 rules:
 - MATCH,PROXY
