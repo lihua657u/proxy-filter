@@ -3,93 +3,112 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 US 001 | ⬇️ 8.41MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸 US 002 | ⬇️ 7.90MB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸 US 003 | ⬇️ 7.85MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸 US 004 | ⬇️ 7.67MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸 US 005 | ⬇️ 7.62MB/s
-  password: None
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸 US 006 | ⬇️ 7.07MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB 001 | ⬇️ 2.00MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 GB 001 | ⬇️ 1.18MB/s
+  name: 🇩🇪 DE 001 | ⬇️ 1.75MB/s
+  port: 1270
+  server: 64.204.147.251
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 GB 002 | ⬇️ 1.74MB/s
   port: 1270
   server: 82.153.62.44
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇦 CA 001 | ⬇️ 1.07MB/s
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 DE 002 | ⬇️ 1.58MB/s
+  port: 1270
+  server: 64.204.147.89
+  servername: xmfhlpy.com
   tls: true
-  type: http
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 BR 001 | ⬇️ 1.12MB/s
+  port: 11371
+  server: 151.244.213.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 BR 002 | ⬇️ 1.12MB/s
+  port: 11371
+  server: 151.244.213.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 BR 003 | ⬇️ 1.12MB/s
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 BR 004 | ⬇️ 1.12MB/s
+  port: 1270
+  server: 151.244.213.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 BR 005 | ⬇️ 1.08MB/s
+  port: 11371
+  server: 151.244.213.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 US 001 | ⬇️ 8.41MB/s
-  - 🇺🇸 US 002 | ⬇️ 7.90MB/s
-  - 🇺🇸 US 003 | ⬇️ 7.85MB/s
-  - 🇺🇸 US 004 | ⬇️ 7.67MB/s
-  - 🇺🇸 US 005 | ⬇️ 7.62MB/s
-  - 🇺🇸 US 006 | ⬇️ 7.07MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.18MB/s
-  - 🇨🇦 CA 001 | ⬇️ 1.07MB/s
+  - 🇬🇧 GB 001 | ⬇️ 2.00MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.75MB/s
+  - 🇬🇧 GB 002 | ⬇️ 1.74MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.58MB/s
+  - 🇧🇷 BR 001 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 002 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 003 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 004 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 005 | ⬇️ 1.08MB/s
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 001 | ⬇️ 8.41MB/s
-  - 🇺🇸 US 002 | ⬇️ 7.90MB/s
-  - 🇺🇸 US 003 | ⬇️ 7.85MB/s
-  - 🇺🇸 US 004 | ⬇️ 7.67MB/s
-  - 🇺🇸 US 005 | ⬇️ 7.62MB/s
-  - 🇺🇸 US 006 | ⬇️ 7.07MB/s
-  - 🇬🇧 GB 001 | ⬇️ 1.18MB/s
-  - 🇨🇦 CA 001 | ⬇️ 1.07MB/s
+  - 🇬🇧 GB 001 | ⬇️ 2.00MB/s
+  - 🇩🇪 DE 001 | ⬇️ 1.75MB/s
+  - 🇬🇧 GB 002 | ⬇️ 1.74MB/s
+  - 🇩🇪 DE 002 | ⬇️ 1.58MB/s
+  - 🇧🇷 BR 001 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 002 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 003 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 004 | ⬇️ 1.12MB/s
+  - 🇧🇷 BR 005 | ⬇️ 1.08MB/s
 rules:
 - MATCH,PROXY
